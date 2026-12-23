@@ -1,0 +1,46 @@
+.sheet-body {
+  height: 100%;        
+  overflow: hidden;    
+  display: flex;
+  flex-direction: column;
+}
+
+.sheet-content {
+  flex: 1;             
+  overflow-y: auto;   
+  padding: 10px;
+  font-family: "Garamond", serif;       
+}
+
+.sheet-header {
+  height: 100px;
+}
+
+.item-delete {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+}
+
+.item:hover .item-delete {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.weapon-icon{
+  float: left;
+  height: 16px;
+  width: 16px;
+}
+
+.confirm-button{
+  float:left;
+}
+
+.text-green{
+  color:darkgreen;
+}
+
+.uses{
+  width: 40%;
+}

@@ -1,0 +1,10 @@
+Mark uses for skills - Resolved
+Mark uses for items
+Hand Axe damage is weird - Resolved
+Popup when changing phases - Resolved
+Focus on talking character - Resolved
+Reroll, oh god
+Display Crit when missing - Resolved
+Dagger scaling is wrong - Resolved
+Check if unit is in range to give a warning but continue - Resolved
+Venom Bow comma in description

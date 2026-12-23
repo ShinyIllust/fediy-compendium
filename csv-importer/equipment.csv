@@ -1,0 +1,19 @@
+Name;Worth;Rank;Effect
+Fledgling Ring;500;8;Grants a 0-Weight Ability, chosen when the Ring is created.
+Deft Ring ;1100;12;Grants a 1-Weight Ability, chosen when the Ring is created.
+Expert Ring ;2500;20;Grants a 2-Weight Ability, chosen when the Ring is created.
+Master Ring ;6000;30;Grants a 3-Weight Ability, chosen when the Ring is created.
+Body Ring ;750;12;Grants the HP +5 Ability.
+Power Ring ;750;12;Grants the Strength +2 Ability.
+Magic Ring ;750;12;Grants the Magic +2 Ability.
+Skill Ring ;750;12;Grants the Skill +2 Ability.
+Speed Ring ;750;12;Grants the Speed +2 Ability.
+Angel Ring ;750;12;Grants the Luck +3 Ability.
+Shield Ring ;750;12;Grants the Defense +2 Ability.
+Barrier Ring ;750;12;Grants the Resistance +2 Ability.
+Life Ring ;1000;15;You recover 5 HP at the start of your phase.
+Training Ring ;1200;15;Sets 5 of your Growth rates to 0 and the other 3 to 100. Choose which upon equipping.
+Warp Ring ;1800;15;You can use your Main Step to teleport to a tile within 1-4 Range.
+Knight Ring ;2500;20;Grants +1 Movement and the Canter Ability.
+Full Guard ;4000;25;Effective Weapons don't inflict increased damage against you.
+Iron Rune ;4000;25;Critical hits don't inflict increased damage against you.

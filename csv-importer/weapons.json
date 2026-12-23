@@ -1,0 +1,32 @@
+{
+  "name": "{{{Name}}}",
+  "type": "weapon",
+  "img": "systems/fediy-compendium/assets/weapontypes/{{Type}}.png",
+  "system": {
+    "type": "{{Type}}",
+    "stat": "{{Stat}}",
+    "damage": "{{Damage}}",
+    "might": "{{Might}}",
+    "hit": "{{Hit}}",
+    "crit": "{{Crit}}",
+    "critmod": "{{CritMod}}",
+    "rng": {
+      "value": "{{RngMin}}",
+      "min": "{{RngMin}}",
+      "max": "{{RngMax}}"
+    },
+    "worth": "{{Worth}}",
+    "rank": "{{Rank}}",
+    "effect": "{{{Effect}}}",
+    "effective": [
+      "{{EffectiveArmor}}",
+      "{{EffectiveBeast}}",
+      "{{EffectiveWinged}}",
+      "{{EffectiveDragon}}",
+      "{{EffectiveMagical}}",
+      "{{EffectiveFeral}}",
+      "{{EffectiveMonster}}",
+      "{{EffectiveInfantry}}"
+    ]
+  }
+}

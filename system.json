@@ -1,0 +1,50 @@
+{
+    "id": "fediy-compendium",
+    "title": "FE DIY Compendium Edition",
+    "description": "A system for playing FE DIY games.",
+    "version": "1.3",
+    "compatibility": {
+        "minimum": 13,
+        "verified": 14
+    },
+    "esmodules": [
+        "fediy.js"
+    ],
+    "styles": [
+        "fediy.css"
+    ],
+    "packs": [
+        {
+            "name": "fediy-macros",
+            "label": "FE DIY Macros",
+            "path": "packs/macros.db",
+            "type": "Macro",
+            "system": "fediy"
+        },{
+            "name": "fediy-items",
+            "label": "FE DIY Items",
+            "path": "packs/items/items.db",
+            "type": "Item",
+            "system": "fediy"
+        },
+        {
+            "name": "fediy-abilities",
+            "label": "FE DIY Abilities",
+            "path": "packs/items/abilities.db",
+            "type": "Item",
+            "system": "fediy"
+        }
+    ],
+    "languages": [
+        {
+            "lang": "en",
+            "name": "English",
+            "path": "lang/en.json"
+        }
+    ],
+    "grid": {
+        "distance": 1,
+        "units": "sq"
+    },
+    "primaryTokenAttribute": "hp"
+}

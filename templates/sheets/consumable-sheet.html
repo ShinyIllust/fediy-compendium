@@ -1,0 +1,33 @@
+<div class="sheet-body">
+    <div class="sheet-content">
+        <header class="sheet-header">
+            <h1>{{item.name}}</h1>
+            <p>{{system.type}}</p>
+        </header>
+        <div>
+            <table>
+                <tr>
+                    {{#if (ne system.uses.max 0)}}<th>{{localize "fediy.consumable.uses"}}</th>{{/if}}
+                    <th>{{localize "fediy.base.worth"}}</th>
+                    {{#if (gt system.rank 0)}}<th>{{localize "fediy.base.rank"}}</th>{{/if}}
+                    <th>{{localize "fediy.base.effect"}}</th>
+                </tr>
+                <tr>
+                    {{#if (ne system.uses.max 0)}}<th>
+                        <p><input class="uses" type="number" name="system.uses.value" value="{{system.uses.value}}"/> / {{system.uses.max}}</p>
+                    </th>
+                    {{/if}}
+                    <th>
+                        <p>{{#if (eq system.worth 0)}}Priceless{{else}}{{system.worth}}{{/if}}</p>
+                    </th>
+                    {{#if (gt system.rank 0)}}<th>
+                        <p>{{system.rank}}</p>
+                    </th>{{/if}}
+                    <th>
+                        <p>{{semicolonToComma system.effect}}</p>
+                    </th>
+                </tr>
+            </table>
+        </div>
+    </div>
+</div>

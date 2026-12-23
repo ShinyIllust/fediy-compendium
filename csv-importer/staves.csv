@@ -1,0 +1,70 @@
+Name;Type;Hit;HitType;PC;RngMin;RngMax;Worth;Rank;Cost;Exp;BaseHeal;MagRatio;Case;Target;Effect
+Heal ;Basic Staff;0;1;0;1;;500;0;2;12;4;2;none;One Ally;
+Mend ;Basic Staff;0;1;0;1;;1100;10;5;18;12;2;none;One Ally;
+Recover ;Basic Staff;0;1;0;1;;2500;18;10;36;20;1;none;One Ally;
+Twin Heal ;Basic Staff;0;1;0;1;;750;8;0;12;0;2;self;Self + One Ally;Heals the target and the user.
+Physic ;Basic Staff;0;1;0;1;6;1400;13;6;18;4;2;none;One Ally;
+Catharsis ;Basic Staff;0;1;0;1;10;3000;21;12;36;12;2;none;One Ally;
+Fortify ;Basic Staff;0;1;0;1;10;3500;27;21;48;8;2;allally;All Allies;Heals all valid targets in range.
+Restore ;Basic Staff;0;1;0;1;;700;9;3;24;0;0;none;One Ally;Clear all negative conditions and staff effects from the target.
+Purify ;Basic Staff;0;1;0;1;;2000;21;8;24;0;0;none;One Ally;Clear all negative conditions and staff effects from the target.
+Rehabilitate ;Basic Staff;0;1;0;1;10;1500;20;9;36;0;0;none;One Ally;Clear all negative conditions and staff effects from the target.
+Unlock ;Basic Staff;0;0;0;1;3;1000;10;10;36;0;0;none;One Locked Object;Target a Locked Object and Unlock it.
+Thief ;Basic Staff;0;1;0;1;5;2500;15;15;24;0;0;specialhit;One Enemy;Attempt to Steal an unequipped Item from a Unit. Roll 1d100 and add (Your Mag - Target Spd)x10 to the result. If the total is greater than 100, you successfully steal the item. Otherwise, you fail and can no longer attempt to steal that Item from that unit.
+Rescue ;Basic Staff;0;1;0;1;4;1500;10;12;24;0;0;none;One Ally;Teleports the target to a tile adjacent to you.
+Send ;Basic Staff;0;1;0;1;4;2000;16;12;24;0;0;none;One Ally;Can only target adjacent units. Teleports the target to a tile within range.
+Warp ;Basic Staff;0;1;0;1;10;5000;30;36;36;0;0;none;One Ally;Teleports a target to a tile adjacent to you. When targeting a Unit that is already adjacent to you, teleports them to a tile within range instead.
+Dispel ;Basic Staff;90;1;0;1;2;1000;12;9;18;0;0;ortile;One Tile or Enemy;Choose one:<ol><li>Target a tile. Automatically hit and end all Persistent Effects affecting that tile.</li><li>Target a Unit. On a hit, dispel all Persistent Effects created by the target, or inflict 100 True Damage if they are a Summon.</li><ol>
+Expel ;Basic Staff;70;1;0;1;10;2000;25;21;36;0;0;ortile;All Tiles and Enemies;Target all tiles and enemy Units in range.<ol><li>For each tile, automatically hit and end all Persistent Effects affecting that tile.</li><li>Roll hit for each targeted unit. On each hit, dispel all Persistent Effects created by that target, or inflict 100 True Damage if they are a Summon. </li></ol>
+Anew ;Basic Staff;0;1;0;1;;5000;30;20;36;0;0;none;One Ally;Target an ally that has already taken their Action on this Phase. They can take another Action on this Phase.
+Barrier ;Light Staff;0;1;0;1;;2000;15;9;18;0;0;none;One Ally;Wards the target for 4 turns.
+Silence ;Light Staff;75;1;0;1;8;2500;24;15;36;0;0;none;One Enemy;On hit, silences the target for 3 turns.
+Seal ;Light Staff;75;1;0;1;8;2500;24;15;36;0;0;none;One Enemy;On hit, seals the target for 3 turns.
+Invoke ;Light Staff;0;0;1;1;;1800;15;6;6;0;0;none;One Tile;Target an empty tile, and summon a Specter there. Its Level equals your Level -5 (minimum of 1).
+Conjure ;Light Staff;0;0;1;1;;5000;30;9;6;0;0;none;One Tile;Target an empty tile, and summon a Specter there. Its Level equals your Level. If you use this staff and still have free PT, you can immediately use it again.
+Light Rune ;Light Staff;0;0;1;1;;500;10;5;12;0;0;none;One Tile;Target an empty tile. Create a barrier of light there, which uses the properties of the Wall Terrain type.
+Light Wall ;Light Staff;0;0;2;1;3;1500;15;10;18;0;0;none;One Tile;Target an empty tile. Create barriers of light there and on two adjacent empty tiles, which use the properties of the Wall Terrain type.
+Entrap ;Light Staff;0;1;3;1;5;3600;24;20;48;0;0;none;One Unit;Target any Unit. Create barriers of light on each empty tile adjacent to them, which use the properties of the Wall Terrain type.
+Warding Rune ;Light Staff;0;0;1;1;;500;12;5;12;0;0;none;One Tile;Target a tile that's empty or occupied by a friendly Unit. Create a protective ward on that tile, which grants +1 DB to Units standing there.
+Light Fort ;Light Staff;0;0;2;1;;1500;18;15;24;0;0;none;One Tile;Target a tile that's empty or occupied by a friendly Unit. Create a healing force on that tile, which heals any Unit standing there for 4+(Mag/2) at the start of their Phase and when the healing force is first created.
+Light Gate ;Light Staff;0;0;3;1;;1500;24;25;36;0;0;none;One Tile;Target a tile that's empty or occupied by a friendly Unit. Create a protective ward on that tile, which grants +2 DB to Units standing on that tile and heals any Unit standing there for 12+(Mag/2) at the start of their Phase and when the protective ward is first created.
+Silent Mist ;Light Staff;0;0;2;1;3;2000;21;18;36;0;0;none;One Tile;Target a tile. Create a square of mist that covers 3x3 tiles, centered on the targeted tile. Any unit is Silenced while in the area, and that Silence can only be cured by leaving the mist.
+Clayshape ;Anima Staff;0;0;1;1;;1200;15;6;6;0;0;none;One Tile;Target an empty tile, and summon a Golem there. Its Level equals your Level -5 (minimum of 1).
+Clockwork ;Anima Staff;0;0;1;1;;2500;20;10;6;0;0;none;One Tile;Target an empty tile, and summon an Automaton (Humanoid or Knight - Your Choice) there. Its Level equals your Level.
+Repair ;Anima Staff;0;1;0;1;;750;10;5;18;12;2;none;One Ally;Heals a target, which must have the Artificial Tag, even if they have the Abiotic Ability and/or were Summoned.
+Gust ;Anima Staff;90;1;0;1;7;500;9;4;12;0;0;none;One Unit;On hit, move the target one tile. Automatically hits allies.
+Tailwind ;Anima Staff;80;1;0;1;7;1100;16;7;12;0;0;none;One Unit;On hit, move the target two tiles. Automatically hits allies.
+Wind Rune ;Anima Staff;0;0;1;1;;500;5;3;12;0;0;none;One Tile;Target an empty tile and choose one of the four cardinal directions. Create a Trap on the target tile, which moves the triggering Unit one tile in the chosen direction. This does not end the triggering Unit's action.
+Maelstrom ;Anima Staff;0;0;2;1;5;2100;16;12;36;0;0;none;One Tile;Target a tile. Create a square of strong winds that covers 5x5 tiles, which costs 3 movement to Flying units.
+Fire Rune ;Anima Staff;0;0;1;1;;500;10;6;12;0;0;none;One Tile;Target an empty tile. Create a Trap on the target tile, which causes (Mag+7) Magical Damage to the triggering Unit. This does not end the triggering Unit's action.
+Ablaze ;Anima Staff;0;0;2;1;3;2100;16;16;24;0;0;none;One Tile;Target a tile. Create a square of flaming ground that covers 3x3 tiles, which causes (Mag) Magical Damage to non-Flying Units each time they start their turn or step into one of these tiles.
+Searing Rune ;Anima Staff;0;0;2;1;;2100;21;18;36;0;0;none;One Tile;Target an empty tile. Create a Trap on the target tile, which causes (Mag+21) Magical Damage to the triggering Unit. This does not end the triggering Unit's action.
+Thunder Rune ;Anima Staff;0;0;1;1;;500;10;5;12;0;0;none;One Tile;Target an empty tile. Create a Trap on the target tile, which shocks the triggering Unit, giving them a -2 CB/DB on their next combat. This does not end the triggering Unit's action.
+Static ;Anima Staff;0;0;2;1;3;1800;15;14;36;0;0;none;One Tile;Target a tile. Create a square of electrified air that covers 3x3 tiles, which gives a -1 CB/DB on all units within the area.
+Flash Rune ;Anima Staff;0;0;3;1;;3600;27;24;48;0;0;none;One Tile;Target a tile. Create a Trap on the target tile, which ends the triggering unit's turn then stuns them for 1 turn.
+Freeze ;Anima Staff;70;1;0;1;8;2700;24;15;24;0;0;none;One Enemy;On hit, freezes the target for 1 turn.
+Warp Rune ;Anima Staff;0;0;3;1;10;5000;30;36;42;0;0;none;Two Tiles;Target an adjacent tile and a tile in range, both empty. Create a pair of Traps, which teleport the triggering unit to the other Trap of the pair, granted its tile is empty. These traps are not destroyed when triggered, but each Unit can only trigger either one only once per Turn.
+Siphon ;Dark Staff;0;1;0;0;1;500;8;10;12;12;2;siphon;Two Allies;Choose two different targets. The first target pays the staff's HP cost, then heal the second target for 12+(Mag/2). This staff can heal units with the Abiotic Ability and/or which were summoned, as long as they have the Undead Tag.
+Life Transference ;Dark Staff;0;1;0;0;8;2000;18;16;24;12;2;siphon;Two Allies;Choose two different targets. The first target pays the staff's HP cost, then heal the second target for 12+(Mag/2). This staff can heal units with the Abiotic Ability and/or which were summoned, as long as they have the Undead Tag.
+Raise ;Dark Staff;0;0;1;1;;800;10;4;6;0;0;none;One Tile;Target an empty tile, and summon a Unit there. Its Level equals your Level -5 (minimum of 1), and Its class depends on a d100 roll:<ul><li>1-40: Revenant</li><li>41-70: Ghoul</li><li>71-100: Bonewalker</li></ul>
+Bind ;Dark Staff;0;0;1;1;;1200;12;5;6;0;0;none;One Tile;Target an empty tile, and summon a Unit there. Its Level equals your Level -5 (minimum of 1), and Its class depends on a d100 roll:<ul><li>1-50: Lost Soul</li><li>51-100: Banshee</li></ul>
+Legion ;Dark Staff;0;0;1;1;;1600;15;6;6;0;0;none;One Tile;Target an empty tile, and summon a Unit there. Its Level equals your Level -5 (minimum of 1), and Its class depends on a d100 roll:<ul><li>1-40: Revenant</li><li>41-70: Ghoul</li><li>71-100: Bonewalker</li></ul> If you use this staff and still have free PT, you can immediately use it again.
+Ritual ;Dark Staff;0;0;1;1;;2500;18;9;6;0;0;none;One Tile;Target an empty tile, and summon a Unit there. Its Level equals your Level, and Its class depends on a d100 roll:<ul><li>1-20: Bael</li><li>21-40: Hellhound</li><li>41-60: Cockatrice</li><li>61-80: Gorgon</li><li>81-100: Mogall</li></ul>
+Juggernaut ;Dark Staff;0;0;3;1;;5000;30;40;10;0;0;none;One Tile;Target an empty tile, and summon a Chimera or Necrodragon (your choice) there. Its Level equals your Level +5 (maximum of 60), and its HP is not divided by 4.
+Hex ;Dark Staff;60;1;0;1;8;2500;16;12;24;0;0;none;One Enemy;On hit, the target loses 1 Luck Point.
+Pain ;Dark Staff;75;1;0;1;8;3000;18;10;18;8;1;none;One Enemy;On hit, the target takes (Mag+8) Magical Damage.
+Plague ;Dark Staff;80;1;0;1;8;1100;7;5;12;0;0;none;One Enemy;On hit, Poisons the target for 3 turns. If the target was already poisoned, Poisons (10) the target for 3 turns instead.
+Fear ;Dark Staff;80;1;0;1;8;1600;10;15;24;0;0;none;One Enemy;On hit, the target gets a -2 CB until the start of your next phase.
+Enfeeble ;Dark Staff;70;1;0;1;8;1600;10;15;24;0;0;none;One Enemy;On hit, the target gets a -2 DB until the start of your next phase.
+Slow ;Dark Staff;70;1;0;1;8;1600;10;15;24;0;0;none;One Enemy;On hit, the target gets -4 AS until the start of your next phase.
+Sleep ;Dark Staff;60;1;0;1;8;3600;24;20;36;0;0;none;One Enemy;On hit, Puts the target to sleep for 3 turns.
+Berserk ;Dark Staff;60;1;0;1;8;3600;24;20;36;0;0;none;One Enemy;On hit, the target goes Berserk for 3 turns.
+Miswarp ;Dark Staff;50;1;0;1;6;4000;20;20;36;0;0;none;One Enemy;On hit, Teleports the target to another tile within range, then they take True Damage equal to 1/2 of their Current HP.
+Mire ;Dark Staff;0;0;2;1;5;2000;16;12;36;0;0;none;One Tile;Target a tile. Create a square of boggy terrain that covers 3x3 tiles, which overrides the terrain cost of those tiles to be 2 for all non-Flying units, if it wasn't higher already. Non-Flying Units that start their turn on the area also take True Damage equal to 1/10 of their Max HP.
+Heal B;Healing Spell;0;1;0;1;;0;-1;2;12;4;2;none;One Ally;
+Mend B;Healing Spell;0;1;0;1;;0;-2;5;18;12;2;none;One Ally;
+Physic B;Healing Spell;0;1;0;1;5;0;-2;6;18;4;2;none;One Ally;
+Restore B;Healing Spell;0;1;0;1;;0;-2;4;18;4;2;none;One Ally;Clear all negative conditions and staff effects from the target.
+Purify B;Healing Spell;0;1;0;1;;0;-3;8;36;12;2;none;One Ally;Clear all negative conditions and staff effects from the target.
+Catharsis B;Healing Spell;0;1;0;1;10;0;-3;12;36;12;2;none;One Ally;
+Rehabilitate B;Healing Spell;0;1;0;1;8;0;-3;10;36;4;2;none;One Ally;Clear all negative conditions and staff effects from the target.

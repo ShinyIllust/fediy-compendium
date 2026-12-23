@@ -1,0 +1,51 @@
+<div class="">
+    <div class="sheet-content">
+        <header class="sheet-header">
+            <h1>{{item.name}}</h1>
+            <p>{{system.type}}</p>
+        </header>
+        <div>
+            <table>
+                <tr>
+                    <th>{{localize "fediy.staff.target"}}</th>
+                    {{#if (ne system.pc 0)}}<th>{{localize "fediy.staff.pc"}}</th>{{/if}}
+                    {{#if (ne system.hit 0)}}<th>{{localize "fediy.main.hit"}}</th>{{/if}}
+                    <th>{{localize "fediy.main.rng"}}</th>
+                    <th>{{localize "fediy.staff.cost"}}</th>
+                    <th>{{localize "fediy.staff.exp"}}</th>
+                    {{#if (ne system.hit 2)}}{{#if (ne system.magratio 0)}}<th>{{localize "fediy.staff.healing"}}</th>{{/if}}{{/if}}
+                    {{#if (eq system.hit 2)}}{{#if (ne system.magratio 0)}}<th>{{localize "fediy.staff.damage"}}</th>{{/if}}{{/if}}
+                    {{#if (ne system.effect "--")}}<th>{{localize "fediy.staff.effect"}}</th>{{/if}}
+                </tr>
+                <tr>
+                    <th>
+                        {{system.target}}
+                    </th>
+                    {{#if (ne system.pc 0)}}<th>{{system.pc}}</th>{{/if}}
+                    {{#if (ne system.hit 0)}}<th>{{#if (eq system.hit 200)}}Special{{else}}{{system.hit}}{{/if}}</th>{{/if}}
+                    <th>{{system.rng.min}}{{#if (ne system.rng.max null)}}~{{system.rng.max}}{{/if}}</th>
+                    <th>{{system.cost}}</th>
+                    <th>{{system.exp}}</th>
+                    {{#if (ne system.hit 2)}}{{#if (ne system.magratio 0)}}<th>{{system.baseheal}}+(Mag{{#if (ne system.magratio 1)}}/{{system.magratio}}{{/if}})</th>{{/if}}{{/if}}
+                    {{#if (eq system.hit 2)}}{{#if (ne system.magratio 0)}}<th>{{system.baseheal}}+(Mag{{#if (ne system.magratio 1)}}/{{system.magratio}}{{/if}}) Magical</th>{{/if}}{{/if}}
+                    {{#if (ne system.effect "--")}}<th>{{{system.effect}}}</th>{{/if}}
+                </tr>
+            </table>
+            <table>
+                <tr>
+                    <th>{{localize "fediy.base.worth"}}</th>
+                    <th>{{#if (lt system.rank 0)}}{{localize "fediy.base.tier"}}{{else}}{{localize "fediy.base.rank"}}{{/if}}</th>
+                </tr>
+                <tr>
+                    <th>
+                        <p>{{#if (eq system.worth 0)}}Priceless{{else}}{{system.worth}}{{/if}}</p>
+                    </th>
+                    <th>
+                        <p>{{#if (eq system.rank 100)}}--{{else}}{{#if (lt system.rank 0)}}{{removeNegative
+                            system.rank}}{{else}}{{system.rank}}{{/if}}{{/if}}</p>
+                    </th>
+                </tr>
+            </table>
+        </div>
+    </div>
+</div>

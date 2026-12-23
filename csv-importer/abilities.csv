@@ -1,0 +1,265 @@
+Name;Type;Subtype;Weight;Recharge;RechargeValue;RechargeMod;Effect;Trigger
+Shove;Innate;;-1;0;;;<b>Active:</b> Target an adjacent Unit. Move them one tile away from you.;
+Canter;Innate;;-1;0;;;After your Main Step, you can use leftover Movement.;
+Mounted;Innate;;-1;0;;;During each Preparations, choose to start in Mounted or Dismounted:<br><ul><li><b>Mounted:</b> Your Max HP counts as 10 points higher for the purposes of Picking Up Units, and you cannot be Picked Up.</li><li><b>Dismounted:</b> Replace your class's Tags with Infantry or Armor (Only if your class had Armor) plus Magical, if you had it. You cannot benefit from Canter. Your Movement is reduced by -2.</li></ul><b>Active:</b> Switch states between Mounted and Dismounted.;
+Fodder;Innate;;-1;0;;;Units don't gain Exp from combats against you.;
+Dark Veil;Innate;;-1;0;;;You have a +2 DB against Dark Magic, but a -2 DB against Light Magic.;
+Abiotic;Innate;;-1;0;;;You are immune to the Poisoned and Asleep conditions, but cannot recover HP through Staves, Healing Spells, or Consumables.;
+Specialist;Innate;;-1;0;;;Your Skill and its Cap are increased by 6 each.;
+Specialist+;Innate;;-1;0;;;Your Skill and its Cap are increased by 12 each.;
+Staff Master;Innate;;-1;0;;;You have proficiency with Light, Anima, and Dark Staves without needing Proficiency in Tomes or Spells.;
+Primal Health;Innate;;-1;0;;;Your HP and its Cap are increased by 15 each.;
+Primal Power;Innate;;-1;0;;;Your Strength and its Cap are increased by 6 each.;
+Primal Arcana;Innate;;-1;0;;;Your Magic and its Cap are increased by 6 each.;
+Primal Finesse;Innate;;-1;0;;;Your Skill and its Cap are increased by 6 each.;
+Primal Agility;Innate;;-1;0;;;Your Speed and its Cap are increased by 6 each.;
+Primal Fortune;Innate;;-1;0;;;Your Luck and its Cap are increased by 9 each.;
+Primal Bulwark;Innate;;-1;0;;;Your Defense and its Cap are increased by 6 each.;
+Primal Blessing;Innate;;-1;0;;;Your Resistance and its Cap are increased by 6 each.;
+Triangle Attack;Innate;;-1;2;0;3;The attack automatically hits and is a critical hit without needing rolls.;You make an attack while meeting all of the following conditions:<ul> <li>You are at range 1-2 from the target.</li> <li>Both your Kinship partners are at the same distance as you from the target.</li> <li>Both your Kinship partners have a weapon equipped that can attack at that range.</li> <li>Your Kinship partners are on opposite sides of the target.</li> <li>Neither you or your Kinship partners are diagonal to the target, or all of you are.</li></ul>Declare before making the attack roll.
+Dependency;Hindrance;;-1;0;;;During Preparations, you can designate one friendly Unit as your Buddy. If you aren't within 3 Tiles of your Buddy, you can only use your Main Step to Wait.;
+Jinx;Hindrance;;-1;0;;;You and all allied units within 3 tiles of you get -2 CB/DB.;
+Old Age;Hindrance;;-1;0;;;All of your Growth Rates are reduced by 10.;
+Pacifist;Hindrance;;-1;0;;;You can't equip Weapons or Techniques.;
+Sickly;Hindrance;;-1;0;;;When you take damage or lose HP, the amount of HP you lose is doubled.<br>If you have <b>Miracle</b>, it can only trigger when you have full HP rather than at least 1/2.;
+Slow Learner;Hindrance;;-1;0;;;Your Skill stats counts as 5 points lower, down to a minimum of 0, for the following purposes:<ul><li>Equipping Weapons.</li><li>Using Staves.</li><li>Gaining or Upgrading Techniques.</li><li>Crafting Items of any kind.</li></ul>;
+Sluggish;Hindrance;;-1;0;;;Your Movement is reduced by 1, and your Movement Cap is reduced by 4.;
+Superficial;Hindrance;;-1;0;;;Your Supports can only go up to Level C.;
+Unruly Mount;Hindrance;;-1;0;;;Units with <b>Mounted</b> only.<br>If you are Mounted at the start of your Phase, roll 1d100. On a roll of 20 or lower, you must use your next Action's Main Step to <b>Use</b> Mounted to Dismount, and you must take an Action on this Phase.;
+HP +5;Simple;;1;0;;;Your HP and its Cap are increased by 5 each. Repeatable.;
+Strength +2;Simple;;1;0;;;Your Strength and its Cap are increased by 2 each. Repeatable.;
+Magic +2;Simple;;1;0;;;Your Magic and its Cap are increased by 2 each. Repeatable.;
+Skill +2;Simple;;1;0;;;Your Skill and its Cap are increased by 2 each. Repeatable.;
+Speed +2;Simple;;1;0;;;Your Speed and its Cap are increased by 2 each. Repeatable.;
+Luck +3;Simple;;1;0;;;Your Luck and its Cap are increased by 3 each. Repeatable.;
+Defense +2;Simple;;1;0;;;Your Defense and its Cap are increased by 2 each. Repeatable.;
+Resistance +2;Simple;;1;0;;;Your Resistance and its Cap are increased by 2 each. Repeatable.;
+Discipline;General;Proficiencies;1;0;;;Choose one of your Proficiencies.<ul><li><b>Weapon Proficiency:</b> Your Skill counts as 5 points higher for the purpose of determining if you can equip Weapons of that type.</li><li><b>Staff Proficiency:</b> Your Skill counts as 5 points higher for the purpose of determining if you can use a Staff.</li><li><b>Technique Proficiency:</b> Your Skill counts as 5 points higher for the purpose of determining when your Techniques get Upgrades, or if you can equip Weapons that require that type of Technique Proficiency.</li></ul>Repeatable, but you must pick a different Proficiency for each instance of Discipline.;
+Martial Training;General;Proficiencies;1;0;;;Choose one Proficiency from Swords, Lances, Axes, Bows, or Daggers that you don't already have.<br><ul><li>You gain Proficiency in that Weapon type, but your Skill counts as 5 points lower, down to a minimum of 0, for the purpose of determining if you can equip Weapons of that type.</li><li>If you gain that same Proficiency from another source, this Ability is immediately replaced with <b>Discipline</b> for the appropriate proficiency. If you already had that, you immediately Remove this Ability instead.</li></ul>Repeatable, but you must pick a different Proficiency for each instance of Martial Training.;
+Magic Initiate;General;Proficiencies;1;0;;;Choose one Proficiency from Light Tomes, Anima Tomes, Dark Tomes, or Staves that you don't already have.<br><ul><li><b>Tomes:</b> You gain Proficiency in that Weapon type, but your Skill counts as 5 points lower, down to a minimum of 0, for the purpose of determining if you can equip Weapons of that type.</li><li><b>Staves:</b> Your Skill counts as 5 points lower, down to a minimum of 0, for the purpose of determining if you can use a Staff.</li><li>If you gain that same Proficiency from another source, this Ability is immediately replaced with <b>Discipline</b> for the appropriate proficiency. If you already had that, you immediately Remove this Ability instead.</li></ul>Repeatable, but you must pick a different Proficiency for each instance of Magic Initiate.;
+Talent;General;Proficiencies;1;0;;;Choose one Proficiency from Unarmed, Light Spells, Anima Spells, Dark Spells, or Healing Spells.<br><ul><li>You gain one Tier 1 Technique of your choice from the appropriate type.</li><li>Upon reaching 15 Skill, this Technique is upgraded into a Tier 2 Technique of your choice.</li><li>Upon reaching 25 Skill, this Technique is upgraded into a Tier 3 Technique of your choice.</li><li>If you aren't proficient already with that type of Technique, you are Proficient with it for the purposes of being able to equip the Technique gained from this Ability, and for equipping Weapons that require that Proficiency.</li></ul>Repeatable.;
+Partners in Arms;General;Proficiencies;0;0;;;Choose one of your Support Partners, then choose one of their proficiencies, except with Techniques.<br><ul><li><b>Weapons:</b> You gain Proficiency in that Weapon type, but your Skill counts as X points lower, down to a minimum of 0, for the purpose of determining if you can equip Weapons of that type.</li><li><b>Staves:</b> Your Skill counts as X points lower, down to a minimum of 0, for the purpose of determining if you can use a Staff.</li><li>If you gain that same Proficiency from another source, you can choose another proficiency from the same Partner. If there are no valid proficiencies to gain, you immediately Remove this Ability instead.</li></ul>X depends on your Support level with the chosen partner:<ul><li><b>C-Support:</b> X=20</li><li><b>B-Support:</b> X=10</li><li><b>A-Support:</b> X=5</li><li><b>S-Support:</b> X=0</li></ul>;
+Ballistician;General;Proficiencies;1;0;;;You must have <b>Bow Proficiency</b> to benefit from this ability.<br>You can equip Siege Weapons.;
+Staff Combat;General;Proficiencies;1;0;;;You must have <b>Staff Proficiency</b> to benefit from this ability.<br>You can equip Staves that you have enough Skill to use. <br>Staves are Physical Weapons with 1 Might, 1 Range, 100 Hit, and a Crit bonus equal to 2× their Exp Gain.;
+Paragon;General;Long-Term;3;0;;;You need 30 less Exp to gain levels, down to a total of 70.;
+Blossom;General;Long-Term;2;0;;;When you gain a Level, you can choose one Stat with a Growth Rate of 25 or higher that you didn't gain on that Level.<ul><li>If you gained up to 3 points worth of Stats in that Level, gain a point in the chosen Stat.</li><li>If you gained 4 or more points worth of Stats in that Level, you can trade one of the points you gained for a point in the chosen Stat.</li></ul>Levels gained to match the campaign's CL during character creation don't benefit from this ability.;
+Friendly;General;Long-Term;1;0;;;When your party gains SP after the end of a Chapter, you gain one additional SP.;
+Instructor;General;Long-Term;2;0;;;When you defeat an enemy, choose one ally within 2 tiles with a Level equal or lower to your own.<br>That Ally gains 15 Exp.;
+Renewal;General;Recovery;2;0;;;At the start of your phase, you recover HP equal to 1/4 of your maximum HP.;
+Good Fortune;General;Recovery;1;0;;;At the start of your phase, roll 1d100 and add your Luck to the result<br>If the total exceeds 60, you recover HP equal to 1/2 of your Luck.<br>If you spend LP to reroll this d100, the result is a 100 instead.;
+Lifetaker;General;Recovery;2;0;;;When you initiate combat and reduce your opponent to 0 HP during that combat, you recover HP equal to 1/2 of your max HP.;
+Thirst;General;Recovery;2;0;;;When you make an Attack and it is a Critical Hit, you can forgo its damage multiplier to instead recover HP equal to 1/2 of the damage inflicted by the attack.;
+Resist;General;Conditions;1;1;30;1;The condition is cleared from you.;A condition is inflicted on you.
+Fast Metabolism;General;Conditions;1;0;;;When you are inflicted with a condition besides Warded, it only lasts 1 turn.;
+Poison Strike;General;Conditions;1;0;;;Your attacks Poison for 3 turns on hit.<br>When using a weapon that Poisons on hit, it always poisons for 3 turns instead, and its damage is increased by 5.;
+Loudmouth;General;Conditions;1;0;;;When Silenced, your Persistent Effects aren't dispelled, and you can still make attacks with Magical Weapons and use Staves with a -2 CB.;
+Silencing Ritual;General;Conditions;1;0;;;<b>Active:</b> You Silence yourself for 3 turns, and all adjacent units for 1 turn. This Ability cannot be used if you are Silenced.;
+Overdrive;General;Conditions;1;0;;;When you initiate combat with a Magic weapon, you can give yourself a +4 CB. After combat, you Silence yourself for 1 turn.;
+Sealing Ritual;General;Conditions;1;0;;;<b>Active:</b> You Seal yourself for 3 turns, and all adjacent units for 1 turn. This Ability cannot be used if you are Sealed.;
+Sleepwalk;General;Conditions;0;0;;;When Sleeping, you can still take your Action, but only the Move Step, and Attacks no longer automatically hit you.;
+Focused Rage;General;Conditions;0;0;;;When Berserk, you can still choose where to move and which target to attack, though you must initiate a Combat if there is any Unit within range.;
+Battle Frenzy;General;Conditions;1;0;;;<b>Active:</b> You Berserk yourself for 3 turns. While the condition persists, you have a +3 CB.;
+Frost Strike;General;Conditions;1;0;;;Your attacks Slow for 2 turns on hit.<br>When using a weapon that Slows on hit, it Slows for 1 more turn.;
+Glaciate;General;Conditions;1;0;;;<b>Aura:</b> At the start of your turn, all enemy units within 3 tiles of you are slowed for 2 turns.;
+Freezing Ritual;General;Conditions;1;0;;;<b>Active:</b> You Freeze yourself for 3 turns, and all adjacent units for 1 turn. This Ability cannot be used if you are Frozen.;
+Celerity;General;Mobility;1;0;;;Your Movement is increased by 1. Repeatable.;
+Wings of Mercy;General;Mobility;1;0;;;You may, at the start of your Action, pick an ally that has 1/2 of their HP or less.Youget +2 Movement and Movement Cap for the rest of that action, but you must end your Action adjacent to the ally you picked at the start of your Action.;
+Pass;General;Mobility;2;0;;;You can pass through enemy units as if they were allies, unless they have the <b>Obstruct</b> ability. ;
+Acrobat;General;Mobility;2;0;;;All of your terrain costs are halved, down to a minimum of 1. ;
+Forester;General;Mobility;1;0;;;This ability has a different effect depending on your Movement Type:<ul><li><b>Basic, Light, Heavy:</b> You treat Forests' move cost as 1.</li><li><b>Cavalry, Heavy Cavalry:</b> You treat Forests' move cost as 2.</li><li><b>Flying:</b> Every fourth Forest tile you enter during your action has a move cost of 0.</li></ul>;
+Mountaineer;General;Mobility;1;0;;;This ability has a different effect depending on your Movement Type:<ul><li><b>Basic, Light, Heavy:</b> You treat Mountains' move cost as 1.5.</li><li><b>Cavalry, Heavy Cavalry:</b> You treat Mountains' move cost as 2.5.</li><li><b>Flying:</b> Every fourth Mountain tile you enter during your action has a move cost of 0.</li></ul>;
+Sand Traveler;General;Mobility;1;0;;;This ability has a different effect depending on your Movement Type:<ul><li><b>Basic, Heavy:</b> You treat Deserts' move cost as 1.</li><li><b>Cavalry, Heavy Cavalry:</b> You treat Deserts' move cost as 2.</li><li><b>Light, Flying:</b> Every fourth Desert tile you enter during your action has a move cost of 0.</li></ul>;
+Seabound;General;Mobility;1;0;;;This ability has a different effect depending on your Movement Type:<ul><li><b>Basic:</b> You treat Shallow Waters' move cost as 2, and Deep Waters' as 3.</li><li><b>Light:</b> You treat Shallow Waters' move cost as 1, and Deep Waters' as 1.5. <br>In addition, you only take (1/10 max HP) True Damage from Deep Water.</li><li><b>Heavy, Cavalry, Heavy Cavalry:</b> You treat Shallow Waters' move cost as 3, and Deep Waters' as 4.</li><li><b>Flying:</b> Every fourth Shallow or Deep Water tile you enter during your action has a move cost of 0.</li></ul>;
+Taunt;General;Targeting;1;0;;;<b>Active:</b> Target an enemy unit. During their next phase, they cannot target anyone besides you with attacks or staves as long as you are a valid target.;
+Blind Spot;General;Targeting;1;0;;;<b>Active:</b> Target an enemy unit. During their next phase, they cannot target you with attacks or staves as long as there is another valid target.;
+Provoke;General;Targeting;4;0;;;Enemies cannot target anyone besides you with attacks or staves as long as you are a valid target.;
+Shade;General;Targeting;4;0;;;Enemies cannot target you with attacks or staves as long as there is another valid target.;
+Multitask;General;Other;1;0;;;You get one additional Main Step during your Action. <br>This Step cannot be used to initiate combat or to use a staff or healing spell.<br>It can be used before or after your normal Main Step.;
+Fast Hands;General;Other;2;0;;;When combat is initiated against you, you can take an Equip Step, which always takes place after the attacker's Equip step.;
+Lucky Duo;General;Other;1;0;;;Choose one of your Support Partners. You can use each other's Luck Points as long as you are both conscious and on the same map.;
+Echo;General;Other;1;0;;;<b>Active:</b> Trigger the effect of all your abilities that take effect at the start of your phase.;
+Hitchhike;General;Other;0;0;;;<b>Active:</b> An adjacent ally picks you up, as long as they would normally be able to do so.<br>This does not use up their action or any of their steps.;
+Lightweight;General;Other;0;0;;; Your Max HP counts as 10 points lower for the purposes of Picking Up Units and being Picked Up.;
+Quick Dismount;General;Other;0;0;;;You must have the <b>Mounted</b> ability to benefit from this Ability.<br>You get an additional Step during your Action, which can only be used while in the Mounted state to switch to the Dismounted state.;
+Focus;General;Other;1;0;;;<b>Active:</b> Make a Recharge Roll for one of your Special Abilities.;
+Observant;General;Other;1;0;;;You can see and identify any Traps within 1-5 Range of you.<br>When you step on a Trap, you may choose not to trigger it.;
+Chivalry;Combat;Combat Bonuses;3;0;;;When you enter combat against an enemy that has full HP at the start of combat, you get +2 CB/DB.;
+Pragmatic;Combat;Combat Bonuses;3;0;;;When you enter combat against an enemy that doesn't have full HP at the start of combat, you get +2 CB/DB.;
+Trample;Combat;Combat Bonuses;1;0;;;When you enter combat at range 1 against an enemy that you could Pick Up if they were willing, you get +2 CB.;
+Elbow Room;Combat;Combat Bonuses;1;0;;;While you are on a tile that grants no DB, you get a +1 CB.;
+Natural Cover;Combat;Combat Bonuses;1;0;;;While you are on a tile that grants DB, you get a further +2 DB.;
+Extend Cover;Combat;Combat Bonuses;1;0;;;While you are on a tile that grants no DB but adjacent to a tile that does, you get +1 DB.;
+Perch;Combat;Combat Bonuses;1;0;;;While you are on a tile that grants DB that you can't benefit from, you get +1 DB.;
+Triangle Adept;Combat;Combat Bonuses;0;0;;;The CB/DB bonus you get from beating an opponent's equipped weapon is tripled to +6.;
+Martial Mimicry;Combat;Combat Bonuses;1;0;;;<b>Active:</b> Choose a weapon type from Swords, Lances, or Axes. Your Physical Unarmed Techniques are treated as the chosen weapon in regards to the weapon triangle until you use this Ability again to choose another weapon type or to end the effect.;
+Magical Mimicry;Combat;Combat Bonuses;1;0;;;<b>Active:</b> Choose a magic type from Light, Anima, or Dark. Your Magical Unarmed Techniques are treated as the chosen magic type in regards to the weapon triangle until you use this Ability again to choose another magic type or to end the effect.;
+Life and Death;Combat;Combat Bonuses;1;0;;;You always have a +2 CB and a -2 DB.;
+Fortress;Combat;Combat Bonuses;1;0;;;You always have a +2 DB, a -1 CB and -15 CR.;
+Gamble;Combat;Combat Bonuses;1;0;;;You always have +30 CR and a -2 CB.;
+Heavy Blade;Combat;Combat Bonuses;1;0;;;You always have a +2 CB and -4 AS.;
+Dancing Blade;Combat;Combat Bonuses;1;0;;;You always have a +4 AS and -2 DB.;
+Death Blow;Combat;Combat Bonuses;2;0;;;When you initiate combat, you get +3 CB.;
+Warding Blow;Combat;Combat Bonuses;2;0;;;When you initiate combat, you get +4 DB.;
+Darting Blow;Combat;Combat Bonuses;2;0;;;When you initiate combat, you get +6 AS.;
+Brash Assault;Combat;Combat Bonuses;2;0;;;When you initiate combat against a Unit that can make a Counterattack, you get +2 CB and +4 AS.;
+Opportunistic;Combat;Combat Bonuses;1;0;;;When you initiate combat against a Unit that can't make a Counterattack, you get +2 CB.;
+Fierce Stance;Combat;Combat Bonuses;2;0;;;When combat is initiated against you, you get +3 CB.;
+Steady Stance;Combat;Combat Bonuses;2;0;;;When combat is initiated against you, you get +2 DB.;
+Swift Stance;Combat;Combat Bonuses;2;0;;;When combat is initiated against you, you  get +6 AS.;
+Close Defense;Combat;Combat Bonuses;1;0;;;When combat is initiated against you from a range shorter than your equipped weapon's minimum range, you get +2 DB.;
+Distant Defense;Combat;Combat Bonuses;1;0;;;When combat is initiated against you from a range longer than your equipped weapon's maximum range, you get +2 DB.;
+Attack Bond;Combat;Combat Bonuses;2;0;;;While adjacent to a friendly Unit, you get +3 CB.;
+Defense Bond;Combat;Combat Bonuses;2;0;;;While adjacent to a friendly Unit, you get +3 DB.;
+Speed Bond;Combat;Combat Bonuses;2;0;;;While adjacent to a friendly Unit, you get +6 AS.;
+Fierce Resolve;Combat;Combat Bonuses;1;0;;;When you have 1/2 of your HP or less at the start of combat, you gain +2 CB.;
+Resilient Resolve;Combat;Combat Bonuses;1;0;;;When you have 1/2 of your HP or less at the start of combat, you gain +2 DB.;
+Swift Resolve;Combat;Combat Bonuses;1;0;;;When you have 1/2 of your HP or less at the start of combat, you gain +4 AS.;
+Wrath;Combat;Combat Bonuses;2;0;;;When you have 1/2 of your HP or less at the start of combat, you gain +40 CR.;
+Parity;Combat;Combat Bonuses;1;1;50;1;For this combat, your CB and your opponent's CB are both 0.; You enter combat.
+Sol;Combat;Offensive Specials;2;1;20;1;If the attack hits, recover HP equal to the damage inflicted by the attack.; You make an attack at range 1-2. Declare before making the attack roll.
+Luna;Combat;Offensive Specials;2;1;20;1; If the attack hits, it inflicts bonus damage depending on the attack's damage:<ul> <li><b>Physical: </b>Bonus damage equal to the target's Defense.</li> <li><b>Magical: </b>Bonus damage equal to the target's Resistance.</li> <li><b>True: </b>Bonus damage equal to the attack's Power.</li></ul>; You make an attack at range 1-2. Declare before making the attack roll.
+Dual Strike;Combat;Offensive Specials;2;1;30;1;Choose one ally that's adjacent to you. They immediately make an attack using their equipped weapon against your target, which has 0 CB regardless of all effects and inflicts 1/2 final damage.;You make an attack at range 1-2 while an ally is adjacent to you. Declare after the attack inflicts damage.
+Savage Blow;Combat;Offensive Specials;2;1;20;1;Immediately after the attack is made, regardless of whether it hits or misses, inflict True Damage equal to 1/2 of your Strength to all units adjacent to you.; You make an attack at range 1-2. Declare before making the attack roll.
+Shockwave;Combat;Offensive Specials;2;1;20;1;Immediately after the attack is made, regardless of whether it hits or misses, inflict True Damage equal to 1/2 of your Magic to all units adjacent to the target.; You make an attack at range 1-2. Declare before making the attack roll.
+Sure Shot;Combat;Offensive Specials;2;1;20;1;If the attack hits, it inflicts bonus damage equal to 1/2 of your Skill. If the attack misses, it hits instead, but without the bonus damage.; You make an attack at range 1-2. Declare before making the attack roll.
+Astra;Combat;Offensive Specials;2;1;20;1;The attack is split into multiple attacks that only inflict 1/2 final damage.The number of attacks depends on your Speed:<ul> <li><b>Up to 8 Speed:</b> 2 Attacks</li> <li><b>9 to 15 Speed:</b> 3 Attacks</li> <li><b>16 to 24 Speed:</b> 4 Attacks</li> <li><b>25 to 35 Speed:</b> 5 Attacks</li> <li><b>36 or more Speed:</b> 6  Attacks</li></ul>If you activate this ability in combination with another <b>Offensive Special</b> on the same trigger, only the first of these attacks benefits from the other ability's effect, and if it provides bonus damage, it isn't halved.; You make an attack at range 1-2. Declare before making the attack roll.
+Rend Heaven;Combat;Offensive Specials;2;1;40;1;If the attack hits, it inflicts bonus damage equal to 1/2 of your Luck. If the attack misses, you can immediately make a Recharge roll for this Ability.; You make an attack at range 1-2. Declare before making the attack roll.
+Armored Blow;Combat;Offensive Specials;2;1;20;1; If the attack hits, it inflicts bonus damage equal to 1/2 of your Defense. The next time you take damage in this combat, it is further reduced by 1/2 of your Defense, even if it's Magic or True damage.; You make an attack at range 1-2. Declare before making the attack roll.
+Mirror Strike;Combat;Offensive Specials;2;1;20;1;If the attack hits, it inflicts bonus damage equal to 1/2 of your Resistance. The next time you take damage in this combat, it is further reduced by 1/2 of your Resistance, even if it's Physical or True damage.; You make an attack at range 1-2. Declare before making the attack roll.
+Glancing Blow;Combat;Offensive Specials;1;1;20;1;The attack hits instead, but inflicts 1/2 final damage. You do not make a Crit roll for this attack.;You miss an attack.
+Miracle;Combat;Defensive Specials;1;1;0;2;You survive the attack with 1 HP.;You have 1/2 of your HP or more and take damage that would reduce you to 0 HP.
+Aegis;Combat;Defensive Specials;2;1;30;1;You only take 1/2 damage from the attack, rounded up.;You are hit by an attack made from range 2 or greater.
+Pavise;Combat;Defensive Specials;2;1;30;1;You only take 1/2 damage from the attack, rounded up.;You are hit by an attack made from range 1.
+Riposte;Combat;Defensive Specials;2;1;30;1;The attacker takes True Damage equal to 1/3 of their Strength + their weapon's Might.;An attack made with a physical weapon hits or misses you.
+Reflect;Combat;Defensive Specials;2;1;30;1;The attacker takes True Damage equal to 1/3 of their Magic + their weapon's Might.;An attack made with a magical weapon hits or misses you.
+Nihil;Combat;Defensive Specials;2;1;30;1;You don't take bonus damage from the attack's Critical Hit and/or Special Ability.;You are hit by an attack that does bonus damage due to a Critical Hit and/or Special Ability.
+Dual Guard;Combat;Defensive Specials;2;1;30;1;You redirect the attack to yourself and take damage instead.<br>Calculate damage with the CB used against your ally, but use your Defense / Resistance.;An adjacent ally is hit by an attack.
+Lucky Shot;Combat;Roll Manipulation;1;0;;;When you would make a hit roll or reroll it, you may spend 1 LP before rolling to take 100 as your result instead.;
+Lucky Critical;Combat;Roll Manipulation;2;0;;;When you would make a crit roll or reroll it, you may spend 1 LP before rolling to take 100 as your result instead.;
+Lucky Dodge;Combat;Roll Manipulation;2;0;;;When an enemy in combat against you would make a hit roll or reroll it, you may spend 1 LP before rolling to force them to take 1 as their result instead.;
+Lucky Charge;Combat;Roll Manipulation;1;0;;;When you make a Recharge roll, you may spend 1 LP before rolling to force the ability to recharge.;
+Vantage;Combat;Attack Count and Order;2;0;;;When combat is initiated against you while you have 1/2 of your HP or less, you make your Counterattack before any other Attacks.;
+Desperation;Combat;Attack Count and Order;2;0;;;When you initiate a combat in which you can make a follow-up attack and you are at 1/2 of your max HP or less, you make both of your attacks before the opponent can make a counter-attack.;
+Wary Fighter;Combat;Attack Count and Order;2;0;;;The Speed advantage needed for you or an enemy unit to make a follow-up attack in combat equals 1/2 of your Max HP. When in combat against enemy that also has this ability, the highest value takes precedence.<br>When an enemy tries to steal from you, they get a penalty to their roll equal to (Your Max HP-8)×5.;
+Close Counter;Combat;Attack Count and Order;2;0;;;If an enemy initiates combat against you at range 1 while you're wielding a non-Technique Weapon with a minimum range of 2, you may Counter-attack anyway, but get -1 CB and -4 AS on that combat if you do.;
+Distant Counter;Combat;Attack Count and Order;2;0;;;If an enemy initiates combat against you at range 2 while you're wielding a non-Technique Weapon with a maximum range of 1, you may Counter-attack anyway, but get -1 CB and -4 AS on that combat if you do.;
+Air Superiority;Combat;Specialized;2;0;;;You must have the Winged Tag to benefit from this Ability.<br>You have a +3 CB/DB against other Units with the Winged Tag.;
+Steelbreaker;Combat;Specialized;2;0;;;During each Preparations, choose one type of Weapon from Sword, Lance, Axe, Bow, or Dagger.<br> You have a +3 CB/DB in combat against Units that have a Weapon of the chosen type equipped, or +1 CB/DB if the Weapon is effective against you.<br>Repeatable. For each additional Instance of this Ability, choose one more type of Weapon during each Preparations.;
+Spellbreaker;Combat;Specialized;2;0;;;During each Preparations, choose one type of Magic from Light, Anima, or Dark.<br> You have a +3 CB/DB in combat against Units that have a Tome or Spell of the chosen type equipped, or +1 CB/DB if the Weapon is effective against you.<br>You also have a +3 DB when a Staff of the chosen type targets you.<br>Repeatable. For each additional Instance of this Ability, choose one more type of Magic during each Preparations.;
+Poacher;Combat;Specialized;2;0;;;During each Preparations, choose one Feral Ancestry from Beast, Winged, or Dragon.<br> You have a +3 CB/DB in combat against Units with the chosen Ancestry.<br>Repeatable. For each additional Instance of this Ability, choose one more Ancestry during each Preparations.;
+Slayer;Combat;Specialized;2;0;;;During each Preparations, choose one Monster Ancestry from Undead, Terror, or Artificial.<br> You have a +3 CB/DB in combat against Units with the chosen Ancestry.<br>Repeatable. For each additional Instance of this Ability, choose one more Ancestry during each Preparations.;
+One-on-one;Combat;Specialized;0;0;;;In combat, you ignore the effects of all Abilities from Units other than yourself and your opponent.;
+Healtouch;Support;Staff Usage;1;0;;;When you heal an ally with a Staff or Healing Spell, the amount restored is increased by 5. Repeatable.;
+Critical Heal;Support;Staff Usage;1;0;;;When you heal an ally with a Staff or Healing Spell, make a Crit roll ignoring any bonuses from your equipped Weapon against an Avoid of 100.<br>If it results in a critical hit, double the amount that you heal that ally for.<br>When using a staff that heals multiple targets, only choose one to receive the double healing. All other targets are healed for the normal amount.;
+Staff Savant;Support;Staff Usage;1;0;;;When you use a Staff or Healing Spell with a range of 1, it has a range of 1-2 instead.;
+Delay;Support;Staff Usage;1;0;;;<b>Active:</b> Use a Staff or Healing Spell targeting an ally. You spend HP and gain Exp normally, but the effect only takes place at the start of your next phase.;
+Runemaster;Support;Staff Usage;2;0;;;Your PT is increased by 1. Repeatable.;
+Summoner;Support;Staff Usage;2;0;;;When you summon a unit with a staff, its Maximum HP is increased by an amount equal to your Magic.;
+Smite;Support;Mobility Support;0;0;;;<b>Active:</b> Target an adjacent Unit. Move them two tiles away from you.;
+Swap;Support;Mobility Support;0;0;;;<b>Active:</b> Target an adjacent ally. Swap places with them.;
+Draw Back;Support;Mobility Support;0;0;;;<b>Active:</b> Target an adjacent ally. Move one tile away from them, then move them into the tile you were on.;
+Reposition;Support;Mobility Support;0;0;;;<b>Active:</b> Target an adjacent ally. Move them to the adjacent tile opposite to where they were.;
+Pivot;Support;Mobility Support;0;0;;;<b>Active:</b> Target an adjacent ally. Move to the adjacent tile opposite to where you were.;
+Knock Back;Support;Mobility Support;0;1;50;3;After combat, your opponent is moved one tile away from you.;You enter combat at range 1-2.
+Drag Back;Support;Mobility Support;0;1;50;3;After combat, you move one tile away from your opponent. Then, your opponent is moved one tile towards you.;You enter combat at range 1-2.
+Lunge;Support;Mobility Support;0;1;50;3;After combat, you swap places with your opponent.;You enter combat at range 1-2.
+Hit and Run;Support;Mobility Support;0;1;50;3; After combat, you move one tile away from your opponent.;You enter combat.
+Perforate;Support;Mobility Support;0;1;50;3;After combat, you move through the target, to the adjacent tile opposite to where you were.;You enter combat at range 1.
+Move Master;Support;Mobility Support;1;0;;;When you succeed on a Recharge Roll for a <b>Mobility Support</b> Ability, all of your abilities in this category recharge.;
+Guidance;Support;Mobility Support;2;0;;;<b>Aura:</b> All allies within 10 tiles of you may, at the start of their Action, get +2 Movement and Movement Cap for the rest of that action, but then they must end their Action adjacent to you.;
+Obstruct;Support;Mobility Support;1;0;;;<b>Aura:</b> All adjacent enemies have the move cost for all terrain increased by 3, unless they have the <b>Pass</b> ability.<br>This cannot make a terrain cost more than their Movement.;
+Savior;Support;Mobility Support;2;0;;;While holding an ally, you do not receive the CB/DB/AS penalty for holding another unit.;
+Deliverer;Support;Mobility Support;2;0;;;While holding an ally, your Movement and Movement Cap are each increased by 2.<br>This Ability cannot be granted by Custom Weapons.;
+Quick Drop;Support;Mobility Support;1;0;;;You can drop a unit that you're holding at the end of your Action. If you have the <b>Canter</b> Ability, you can do so before or after using your leftover movement.;
+Build+10;Support;Mobility Support;0;0;;;Your Max HP counts as 10 points higher for the purposes of Picking Up Units and being Picked Up.;
+Rally Power;Support;Combat Support;0;0;;;<b>Active:</b> All allies adjacent to you get a +2 CB on their next combat.¹;
+Rally Defense;Support;Combat Support;0;0;;;<b>Active:</b> All allies adjacent to you get a +2 DB on their next combat.¹;
+Rally Speed;Support;Combat Support;0;0;;;<b>Active:</b> All allies adjacent to you get +4 AS on their next combat.¹;
+Rally Critical;Support;Combat Support;0;0;;;<b>Active:</b> All allies adjacent to you get a +20 CR on their next combat.¹;
+Rally Movement;Support;Combat Support;1;0;;;<b>Active:</b> All allies adjacent to you get +1 Movement until the end of this phase.¹<br>If you grant a bonus to an ally that didn't have it already, you gain 12 Exp.;
+Rally Spectrum;Support;Combat Support;1;0;;;<b>Active:</b> All allies adjacent to you get +1 CB/DB and +2 AS on their next combat. ¹<ul><li>If you have Rally Power, allies get +2 CB instead.</li><li>If you have Rally Defense, allies get +2 DB instead.</li><li>If you have Rally Speed, allies get +4 AS instead.</li><li>If you have Rally Critical, allies also get a +20 CR.</li></ul>If you grant a bonus to an ally that didn't have it already, you gain 12 Exp.;
+Distant Rally;Support;Combat Support;1;0;;;<b>Active:</b> Use one of your 0 Wt <b>Rally</b> abilities:You target one additional ally within 2-3 range with it.<br>Alternatively, use one of your 1 Wt <b>Rally</b> abilities: It only targets one ally within 2-3 range instead.<br>If you grant a bonus to an ally that didn't have it already and didn't gain Exp from the ability you used already, you gain 12 Exp.;
+Self Rally;Support;Combat Support;1;0;;;<b>Active:</b> Use one of your 0 Wt <b>Rally</b> abilities: You target yourself with it instead.;
+Super Rally;Support;Combat Support;2;0;;;<b>Active:</b> Use one of your 0 Wt <b>Rally</b> abilities: It only targets one adjacent ally, but the bonus given is doubled.<br>If you grant a bonus to an ally that didn't have it already, you gain 12 Exp.;
+Seal Power;Support;Combat Support;1;0;;;After combat, you inflict your opponent with a -2 CB on their next combat.;
+Seal Defense;Support;Combat Support;1;0;;;After combat, you inflict your opponent with a -2 DB on their next combat.;
+Seal Speed;Support;Combat Support;1;0;;;After combat, you inflict your opponent with a -4 AS on their next combat.;
+Guard;Support;Combat Support;1;0;;;<b>Aura:</b> All allies adjacent to you get +2 DB against physical attacks.;
+Ward;Support;Combat Support;1;0;;;<b>Aura:</b> All allies adjacent to you get +2 DB against magical attacks.;
+Distraction;Support;Combat Support;1;0;;;<b>Aura:</b> All enemy units adjacent to you get -2 CB in combat against anyone except you.;
+Malefic Aura;Support;Combat Support;1;0;;;<b>Aura:</b> All enemy units adjacent to you get -2 DB in combat against anyone except you.;
+Fierce Partner;Support;Combat Support;2;0;;;<b>Aura:</b> All of your support partners within 3 tiles of you get +2 CB.;
+Evasive Partner;Support;Combat Support;2;0;;;<b>Aura:</b> All of your support partners within 3 tiles of you get +2 DB.;
+Swift Partner;Support;Combat Support;2;0;;;<b>Aura:</b> All of your support partners within 3 tiles of you get +4 AS.;
+Devoted Partner;Support;Combat Support;1;0;;;Choose one of your Support Partners.<ul><li>The stat bonus they gain from your Support is increased by 1. This bonus is doubled for HP as usual.</li><li>If you have a Support of rank C to A, they gain a +1 CB/DB while within 3 Tiles of you as if you had an S-Support.</li><li>If you have an S-Support, they gain a +2 CB/DB while within 3 Tiles of you instead of the normal bonus.</li></ul>;
+Steal;Support;Resources;2;0;;;<b>Active:</b> Attempt to steal an unequipped item from an adjacent enemy unit. Roll 1d100 and add 10 times your Speed to the result. <br>If the total exceeds 75 plus 10 times the targets' Speed, you successfully steal the item and gain Exp as if you had damaged that enemy in combat.<br>If you fail to steal an item, you cannot try to steal that item from that unit again for the rest of the chapter.<br><br>Alternatively, You unlock an adjacent Locked object. Gain 20 Exp when you do so.<br><br><b>Passive:</b> When an enemy tries to steal from you, they get -20 to their roll.;
+Sleight of Hand;Support;Resources;1;0;;;You must have the <b>Steal</b> ability to benefit from this ability.<br>When you try to <b>Steal</b> from an enemy unit, you can, instead of taking an item from them, try to force them to equip an item, which may be an item from your inventory. If you fail the roll, you can no longer use Sleight of Hand against that unit for the rest of the chapter.<br><br>If you plant an item on an enemy this way, they do not drop it upon being defeated.<br>You cannot force an enemy to equip or unequip a Technique.;
+Mug;Support;Resources;1;0;;;You must have the <b>Steal</b> ability to benefit from this ability.<br>When you initiate combat against an adjacent enemy that you can make a follow-up attack against, you can forgo that follow-up attack to instead attempt to <b>Steal</b> from them after combat. If you reduce them to 0 HP in the combat, you make your Steal attempt before they are removed from play.;
+Saboteur;Support;Resources;2;0;;;You must have the <b>Steal</b> ability to benefit from this ability.<br>When you succeed in using <b>Steal</b> against an enemy, they also get a -2 CB/DB and -4 AS on their next combat.;
+Nonlethal Force;Support;Resources;1;0;;;When you attempt to Subdue an enemy, you get a +3 CB.;
+Nonlethal Ward;Support;Resources;1;0;;;When you attempt to Subdue an enemy, you get a +3 DB.;
+Nonlethal Haste;Support;Resources;1;0;;;When you attempt to Subdue an enemy, you get +6 AS.;
+Chemist;Support;Resources;1;0;;;When you use a Medicine item that recovers HP, the amount of HP recovered is 1.5 times the normal.<br>In addition, when you use Pure Water, the Warded condition lasts 5 turns instead.;
+Quick Salve;Support;Resources;1;0;;;You get an additional Step in your Action, which you can use between your Trade Step and your Main Step. It can only be used to use <b>Medicine</b> items.;
+Medicate;Support;Resources;0;0;;;When you use a <b>Medicine</b> item, you can target an adjacent allied unit with its effect instead of yourself.<br>When you do so, you gain 20 Exp.;
+Freebie;Support;Resources;1;0;;;When you use a <b>Medicine</b> item, roll 1d100 and add your Luck to the result.<br>If the total exceeds 60, the item loses no uses.;
+Pillage;Support;Resources;1;0;;;When you reduce an enemy's HP to 0, roll 1d100 and add your Luck to the result. If the total exceeds 60, you gain (5×Luck) Gold.;
+Restock;Support;Resources;1;0;;;During each Preparations, choose one <b>Medicine</b> item. You fully restore its' Uses.;
+Virtuoso;Support;Resources;1;0;;;Your Skill counts as 5 points higher for the purpose of determining if you can craft an item.;
+Perform;Support;Performance;2;0;;;<b>Active:</b> Target an adjacent ally that has already taken their Action on this Phase. They can take another Action on this Phase. You gain 18 Exp after using this Ability, and cannot benefit from any effect that lets you use leftover movement on the turn you use it. You can only use this Ability once per turn.<br><br><b>Passive:</b> Your HP is reduced by 5, and its Cap is reduced by 10.<br>Your Strength, Magic, Speed, Skill, Defense, and Resistance are each lowered by 1, and their Caps are each lowered by 5.;
+Combat Performer;Support;Performance;1;0;;;<b>Perform</b>'s Passive component  no longer applies to you.;
+Distracting Performance;Support;Performance;1;0;;;You can target enemies with <b>Perform</b>. When you do so, the target is stunned for one turn or until combat is initiated against them.;
+Far-Reaching Performance;Support;Performance;2;0;;; You can target allies within 1-2 range with <b>Perform</b>.;
+Double Performance;Support;Performance;2;0;;; You can target two units on opposite sides with <b>Perform</b>. If you have <b>Far-Reaching Performance</b>, both targets must be at the same range.;
+Special Performance;Support;Performance;2;0;;; When you <b>Perform</b> for an ally, they gain a +2 CB/DB on their next combat.;
+Charm;Restricted;Lord;1;0;;;<b>Aura:</b> All allied units within 3 tiles of you get +1 CB/DB.;
+Solidarity;Restricted;Lord;1;0;;;<b>Aura:</b> All allied units within 3 tiles of you get +20 CR.;
+Daunt;Restricted;Lord;1;0;;;<b>Aura:</b> All enemy units within 3 tiles of you get -1 CB/DB.;
+Refresh;Restricted;Lord;1;0;;;<b>Aura:</b> At the start of your turn, all allied units within 3 tiles of you recover an amount of HP equal to 1/10 of their maximum HP.;
+Boon;Restricted;Lord;1;0;;;<b>Aura:</b> At the start of your turn, all allied units within 3 tiles of you have all their negative conditions cleared.</ul>;
+Ferocious Commander;Restricted;Lord;1;0;;;<b>Aura:</b> You and all allied units on the map get a +1 CB.;
+Stalwart Commander;Restricted;Lord;1;0;;;<b>Aura:</b> You and all allied units on the map get a +1 DB.;
+Aether;Restricted;Lord;3;1;15;1;The attack is split into two attacks.<br>If the first attack hits, recover HP equal to 1/2 of the damage dealt by the attack.If the second attack hits, it inflicts bonus damage depending on the attack's damage:<ul> <li><b>Physical: </b>Bonus damage equal to 1/2 of the target's Defense.</li> <li><b>Magical: </b>Bonus damage equal to 1/2 of the target's Resistance.</li> <li><b>True: </b>Bonus damage equal to 1/2 of the attack's Power.</li></ul>If you activate this ability in combination with another <b>Offensive Special</b> on the same trigger, only the second attack benefits from the other ability's effect.;You make an attack at range 1-2. Declare before making the attack roll.
+Rightful Ruler;Restricted;Lord;1;0;;;You have a +20 bonus to your Recharge Rolls.;
+Keen Senses;Restricted;Feral (Beast / Winged);2;0;;;You have a +20 bonus to your Hit Rate.;
+Sixth Sense;Restricted;Feral (Beast / Winged);2;0;;;You have a +20 bonus to your Evasion.;
+Savagery;Restricted;Feral (Beast / Winged);2;0;;;You have a +20 bonus to your Crit Rate.;
+Quickclaw;Restricted;Feral (Beast);3;1;10;1;You get another Main Step on this Action, which you must use to Initiate Combat again.; A combat you initiated ends.
+Howl;Restricted;Feral (Beast);1;1;30;1;The attacker cannot make any more attacks in this combat.;You are hit by an attack.
+Unfurled Wings;Restricted;Feral (Winged / Dragon);2;0;;;If you have the Infantry tag or are in a Feral class:<ul><li>Your Movement type becomes Flying instead.</li><li>After your Main Step, you can use leftover Movement.</li></ul>This ability has no effect otherwise.;
+Galeforce;Restricted;Feral (Winged);3;1;10;1;Once this Action ends, you can take another Action on this Phase.;You defeat an enemy during your Action. Can only trigger once per Phase.
+Shriek;Restricted;Feral (Winged);1;1;30;1;The attacker loses a Luck Point.;You are hit by an attack.
+Blood Tide;Restricted;Feral (Dragon);2;0;;;<b>Aura:</b> All allied units adjacent to you get +3 CB.;
+Night Tide;Restricted;Feral (Dragon);2;0;;;<b>Aura:</b> All allied units adjacent to you get +3 DB.;
+Stormy Tide;Restricted;Feral (Dragon);2;0;;;<b>Aura:</b> All allied units adjacent to you get +6 AS.;
+White Pool;Restricted;Feral (Dragon);2;0;;;<b>Aura:</b> At the start of your turn, all allied units adjacent to you recover an amount of HP equal to 1/2 of your Magic.;
+Ire;Restricted;Feral (Dragon);3;1;10;1;Immediately after the attack is made, regardless of whether it hits or misses, inflict True Damage equal to 1/2 of your Strength + 1/2 of your Magic to all units adjacent to you or to your target, excluding yourself.;You make an attack at range 1-2. Declare before making the attack roll.
+Dragonskin;Restricted;Feral (Dragon);2;1;20;1;You only take 1/2 of that damage, rounded up.;You take damage.
+Contagion;Restricted;Monster (Undead / Terror);1;0;;;<b>Aura:</b> At the start of your phase, all enemies within 3 tiles of you are Poisoned for 3 turns.;
+Death Aura;Restricted;Monster (Undead / Terror);2;0;;;<b>Aura:</b> At the start of your phase, all enemies within 3 tiles of you take True Damage equal to 1/5 of their maximum HP.;
+Decay;Restricted;Monster (Undead / Terror);1;0;;;<b>Aura:</b> At the start of your phase, all enemies within 3 tiles of you are Sealed for 1 turn.;
+Relentless;Restricted;Monster (Undead / Terror);1;0;;;Whenever you use a Special Ability that triggers due to you making an attack, you can immediately make a Recharge roll for it.;
+Steadfast;Restricted;Monster (Undead / Artificial);1;0;;;Whenever you use a Special Ability that triggers due to taking damage or being hit, you can immediately make a Recharge roll for it.;
+Grisly Wound;Restricted;Monster (Undead);2;0;;;Each time you hit an attack, it inflicts bonus damage equal to 1/10 of the target's maximum HP.;
+Death Touch;Restricted;Monster (Undead);3;1;15;1;If the attack hits, it inflicts bonus damage equal to 1/2 of the target's maximum HP.;You make an attack at range 1-2.
+Death Gaze;Restricted;Monster (Terror);2;0;;;After combat, your opponent takes True Damage equal to 1/5 of their maximum HP.;
+Stone Gaze;Restricted;Monster (Terror);3;1;15;1;If the attack hits, it inflicts no damage. Instead, the combat ends and the target is Stunned for 3 turns. Until the condition ends, the target cannot gain or lose HP through any means.;You make an attack.
+Power Overload;Restricted;Monster (Artificial);1;0;;;When you enter combat, you may choose to gain a +2 CB for that combat.<br>If you do, you take True Damage equal to 1/4 of your maximum HP after combat.;
+Barrier Overload;Restricted;Monster (Artificial);1;0;;;When you enter combat, you may choose to gain a +2 DB for that combat.<br>If you do, you take True Damage equal to 1/4 of your maximum HP after combat.;
+Quick Overload;Restricted;Monster (Artificial);1;0;;;When you enter combat, you may choose to gain +4 AS for that combat.<br>If you do, you take True Damage equal to 1/4 of your maximum HP after combat.;
+Rapid Overload;Restricted;Monster (Artificial);1;0;;;At the start of your Action, you may choose to gain +2 Movement for that action.<br>If you do, you take True Damage equal to 1/3 of your maximum HP after your Move Step.;
+Shell;Restricted;Monster (Artificial);2;1;30;1;The damage is reduced by 5.;You take damage.
+Astuteness;Restricted;Enemy-Only;-1;0;;;You cannot be stolen from, enemies cannot try to subdue you, and you cannot be forced to equip or unequip items against your will.;
+Inexorable;Restricted;Enemy-Only;-1;0;;;You cannot be Silenced, Stunned, Sealed, put to Sleep, Berserked, or Frozen.;
+Fade Away;Restricted;Enemy-Only;-1;0;;;When your HP is reduced to 0, you are immediately destroyed, alongside all of your items, even if they are not currently in your inventory. Items you have taken from other units don't count as your items.;
+Colossus;Restricted;Enemy-Only;-1;0;;; You take up a 2x2 square of tiles.<ul><li>All types of terrain (except Indoor Walls) have a cost of 1 for you, and their cost cannot be increased above that.</li><li>You ignore Other Bonuses and Penalties from Terrain (except Indoor Walls).</li><li>You only count as being in the area of Persistent Effects that affect an area if 1/2 or more of the tiles you take up are in that area.</li><li>Attacks and effects targeting you can target any of the tiles you take up.</li><li>Your own Attacks and effects can originate from any of the tiles you take up.</li></ul>;
+Titan;Restricted;Enemy-Only;-1;0;;;You take up a 3x3 square of tiles.<ul><li>All types of terrain (except Indoor Walls) have a cost of 1 for you, and their cost cannot be increased above that.</li><li>You ignore Other Bonuses and Penalties from Terrain (except Indoor Walls).</li><li>You only count as being in the area of Persistent Effects that affect an area if 1/2 or more of the tiles you take up are in that area.</li><li>Attacks and effects targeting you can target any of the tiles you take up.</li><li>Your own Attacks and effects can originate from any of the tiles you take up.</li></ul>;
+Protection;Restricted;Enemy-Only;-1;0;;;Your HP cannot be reduced below a certain Threshold, except by attacks made with one or more specific Relic Weapons. The Threshold is picked by the GM when this Ability is given to a unit:<ul><li>Minimum: 1 HP</li><li>Medium: 1/2 of your Max HP</li><li>Maximum: Your Max HP (Damage from sources other than the specified Relic Weapon(s) cannot harm you.)</li></ul>;
+Tenacity;Restricted;Enemy-Only;-1;0;;;When your HP is reduced to 0, you aren't removed from play. Instead, at the start of next Player Phase:<ul><li>You recover all your HP.</li><li>You recover all your LP.</li><li>You recharge all your Special Abilities.</li></ul>Repeatable: For each instance of this Ability, it can trigger once.;
+Undying;Restricted;Enemy-Only;-1;0;;;When your HP is reduced to 0, the unit that defeated you does not gain increased Exp, and you aren't removed from play. Instead, at the start of next Player Phase:<ul><li>You recover all your HP.</li><li>You recover all your LP.</li><li>You recharge all your Special Abilities.</li></ul>The GM may impose a special condition: if it is met when this ability would trigger, Undying fails to trigger and you are defeated and removed from play as normal. Some examples of conditions:<ul><li>A certain unit or group of units is no longer in play.</li><li>An object on the map has been destroyed or disabled via interaction.</li><li>The damage that reduced you to 0 HP was inflicted by one or more specific Relic Weapons.</li></ul>;
+Rightful Deity;Restricted;Enemy-Only;0;0;;;At the start of your Phase, you make a Recharge Roll for all of your Special Abilities. You automatically succeed in all Recharge Rolls.;
+Providence;Restricted;Enemy-Only;3;0;;;You do not need to spend staves' HP costs.;
+Runemaster+;Restricted;Enemy-Only;3;0;;;You have unlimited PT.;
+Staff Savant+;Restricted;Enemy-Only;3;0;;;When you use a staff with a range shorter than 1-10, it has a range of 1-10 instead.;
+Incorporeal;Restricted;Enemy-Only;3;0;;;If you are hit by a Physical Attack made with a Weapon or Technique that isn't effective against you, you take no damage from it.<br>All damage that you take is doubled.;
+Magic Void;Restricted;Enemy-Only;3;0;;;If you are hit by a Magic Attack made with a Weapon or Technique that isn't effective against you, you take no damage from it.<br>All damage that you take is doubled.;

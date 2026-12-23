@@ -1,0 +1,81 @@
+<div class="sheet-body">
+    <div class="sheet-content">
+        <header>
+            <h1>{{item.name}}</h1>
+            <h2>{{system.type}}</h2>
+        </header>
+        <div>
+            <table>
+                <tr>
+                    <th>{{localize "fediy.weapon.stat"}}</th>
+                    <th>{{localize "fediy.weapon.damage"}}</th>
+                    <th>{{localize "fediy.weapon.might"}}</th>
+                    <th>{{localize "fediy.main.hit"}}</th>
+                    <th>{{localize "fediy.main.rng"}}</th>
+                </tr>
+                <tr>
+                    <th>
+                        <p>
+                            {{#if (gt system.stat 0)}}Strength{{/if}}
+                            {{#if (lt system.stat 0)}}Magic{{/if}}
+                            {{#if (eq system.stat 0)}}None{{/if}}
+                        </p>
+                    </th>
+                    <th>
+                        <p>
+                            {{#if (eq system.damage 0)}}
+                            Physical
+                            {{else if (eq system.damage 1)}}
+                            Magical
+                            {{else if (eq system.damage 2)}}
+                            True
+                            {{/if}}
+                        </p>
+                    </th>
+                    <th>
+                        <p>{{system.might}}</p>
+                    </th>
+                    <th>
+                        <p>{{system.hit}}</p>
+                    </th>
+                    <th>
+                        <p>{{system.rng.min}}{{#if (ne system.rng.max null)}}~{{system.rng.max}}{{/if}}</p>
+                    </th>
+
+                </tr>
+                <tr>
+                    <th>{{localize "fediy.base.worth"}}</th>
+                    <th>{{#if (lt system.rank 0)}}{{localize "fediy.base.tier"}}{{else}}{{localize "fediy.base.rank"}}{{/if}}</th>
+                    {{#if (ne system.crit 0)}}
+                    <th>{{localize "fediy.weapon.crit"}}</th>
+                    <th colspan='2'>{{localize "fediy.base.effect"}}</th>
+                    {{/if}}
+                    {{#if (eq system.crit 0)}}
+                    <th colspan='3'>
+                        <p>{{localize "fediy.base.effect"}}</p>
+                    </th>
+                    {{/if}}
+                </tr>
+                <tr>
+                    <th>
+                        <p>{{#if (eq system.worth 0)}}Priceless{{else}}{{system.worth}}{{/if}}</p>
+                    </th>
+                    <th>
+                        <p>{{#if (eq system.rank 100)}}--{{else}}{{#if (lt system.rank 0)}}{{removeNegative
+                            system.rank}}{{else}}{{system.rank}}{{/if}}{{/if}}</p>
+                    </th>
+                    {{#if (ne system.crit 0)}}
+                    <th>{{system.crit}}</th>
+                    <th colspan='2'>
+                        <p>{{semicolonToComma system.effect}}</p>
+                    </th>{{/if}}
+                    {{#if (eq system.crit 0)}}
+                    <th colspan='3'>
+                        <p>{{semicolonToComma system.effect}}</p>
+                    </th>
+                    {{/if}}
+                </tr>
+            </table>
+        </div>
+    </div>
+</div>

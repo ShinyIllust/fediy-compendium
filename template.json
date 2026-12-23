@@ -1,0 +1,14 @@
+{
+  "Actor": {
+    "types": ["unit"],
+    "unit": {}
+  },
+  "Item": {
+    "types": ["weapon", "staff", "equipment", "consumable", "ability"],
+    "weapon": {},
+    "staff": {},
+    "equipment": {},
+    "consumable": {},
+    "ability": {}
+  }
+}

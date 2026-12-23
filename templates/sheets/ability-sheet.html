@@ -1,0 +1,33 @@
+<div class="sheet-body">
+    <div class="sheet-content">
+        <header class="sheet-header">
+            <h1>{{item.name}}</h1>
+            <p>{{system.type}} Ability</p>
+            <p>{{system.subtype}}</p>
+        </header>
+        <div>
+            <table>
+                <tr>
+                    <th>{{localize "fediy.ability.weight"}}</th>
+                    {{#if system.recharge}}<th>{{localize "fediy.ability.recharge"}}</th>
+                    <th>{{localize "fediy.ability.trigger"}}</th>{{/if}}
+                    <th>{{localize "fediy.ability.effect"}}</th>
+                    {{#if (ne system.recharge 0)}}<th>Ready?</th>{{/if}}
+                </tr>
+                <tr>
+                    <th>
+                        <p>{{#if (eq system.weight -1)}}--{{else}}{{system.weight}}{{/if}}</p>
+                    </th>
+                    {{#if (eq system.recharge 1)}}<th><p>{{system.rechargevalue}} + {{#if this.document.parent}}{{this.document.parent.system.luck}}{{#if (ne system.rechargemod 1)}} * {{system.rechargemod}}{{/if}}{{this.document.parent.system.rechargemod}}{{else}}Luck{{#if (ne system.rechargemod 1)}} * {{system.rechargemod}}{{/if}}{{/if}}</p></th>
+                    <th><p>{{{system.trigger}}}</p></th>{{/if}}
+                    {{#if (eq system.recharge 2)}}<th><p>[<input type="number" name="system.sp" value="{{system.sp}}" min="0" width="20px"> + {{#if this.document.parent}}{{this.document.parent.system.luck}}{{else}}Luck{{/if}}] / {{system.rechargemod}}</p></th>
+                    <th><p>{{{system.trigger}}}</p></th>{{/if}}
+                    <th>
+                        <p>{{{system.effect}}}</p>
+                    </th>
+                    {{#if (ne system.recharge 0)}}<th><input type="checkbox" name="system.ready" {{#if system.ready}}checked{{/if}}><button data-action="recharge" {{#if system.ready}}disabled{{/if}}>Recharge</button></th>{{/if}}
+                </tr>
+            </table>
+        </div>
+    </div>
+</div>

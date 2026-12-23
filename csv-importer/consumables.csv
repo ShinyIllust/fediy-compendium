@@ -1,0 +1,38 @@
+Name;Type;Uses;Worth;Rank;Effect
+Herb ;Medicine;6;300;0;You recover 10 HP.
+Vulnerary ;Medicine;5;600;8;You recover 20 HP.
+Concoction ;Medicine;4;1200;16;You recover 40 HP.
+Elixir ;Medicine;3;2000;24;You recover all your HP.
+Antitoxin ;Medicine;5;150;0;You recover from Poison.
+Echo Herbs ;Medicine;3;300;10;You recover from Silence.
+Panacea ;Medicine;3;450;15;You recover from all conditions.
+Pure Water ;Medicine;3;750;18;You are Warded for 4 turns.
+Soothing Incense ;Medicine;1;100;6;You recover 10 HP at the start of your phase for the next 3 phases.
+Blessed Incense ;Medicine;1;300;12;You recover 20 HP at the start of your phase for the next 4 phases.
+Finesse Incense ;Medicine;1;200;15;Until the start of your next Phase, roll twice for all of your Attacks and take the highest result.
+Litany Incense ;Medicine;1;200;15;Until the start of your next Phase, Units attacking you roll twice for their Attacks and take the lowest result.
+Ire Incense ;Medicine;1;200;15;Until the start of your next Phase, roll twice for all of your Critical Hits and take the highest result.
+Might Incense ;Medicine;1;400;18;Until the start of your next Phase, all of your Attacks deal 5 more Damage.
+Grace Incense ;Medicine;1;400;18;Until the start of your next Phase, you take 5 less Damage from all Attacks.
+Haste Incense ;Medicine;1;750;20;Until the start of your next Phase, you make an additional Attack at the end of every Combat, after either Unit's Follow-Up Attack.
+Door Key ;Key;1;100;-1;Unlock an adjacent Locked Door.
+Chest Key ;Key;1;100;-1;Unlock an adjacent Locked Chest.
+Keyring ;Key;3;500;-1;Unlock an adjacent Locked Door or Chest.
+Life Fruit ;Permanent Upgrade;1;2500;25;Permanently increase your HP by +5.
+Griffon Egg ;Permanent Upgrade;1;2500;25;Permanently increase your Str by +2.
+Sun Honey ;Permanent Upgrade;1;2500;25;Permanently increase your Mag by +2.
+Pomegranate Jam ;Permanent Upgrade;1;2500;25;Permanently increase your Skl by +2.
+Pegasus Cheese ;Permanent Upgrade;1;2500;25;Permanently increase your Spd by +2.
+Miracle Bean ;Permanent Upgrade;1;2500;25;Permanently increase your Lck by +3.
+Wyvern Jerky ;Permanent Upgrade;1;2500;25;Permanently increase your Def by +2.
+Blessed Wine ;Permanent Upgrade;1;2500;25;Permanently increase your Res by +2.
+Olympia's Tear¹ ;Permanent Upgrade;1;4000;30;Permanently increase your Mov by +1.
+Advanced Seal ;Permanent Upgrade;1;3000;25;Can only be used if you are at least Level 10 and at most Level 20, in a Basic Class. You immediately Promote to an Advanced Class, and you may skip to Level 21.
+Master Crown ;Permanent Upgrade;1;5000;30;Can only be used if you are at least Level 30 and at most Level 40. You immediately Promote to a Master Class, and you may skip to Level 41. If you skip past Level 35 in this way, you gain the Ability from that Level anyway.
+Seed of Trust ;Permanent Upgrade;1;500;8;You gain 1 Support Point with another Unit.
+Green Gem ;Treasure;0;1000;-1;Can be sold for its full Worth of 1000g.
+Red Gem ;Treasure;0;2500;-1;Can be sold for its full Worth of 2500g.
+Blue Gem ;Treasure;0;5000;-1;Can be sold for its full Worth of 5000g.
+White Gem ;Treasure;0;10000;-1;Can be sold for its full Worth of 10000g.
+Arcane Coin ;Treasure;0;0;-1;Required to create Custom Items.
+Divine Coin ;Treasure;0;0;-1;Required to create Relics.

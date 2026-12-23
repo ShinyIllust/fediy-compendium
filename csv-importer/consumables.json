@@ -1,0 +1,16 @@
+{
+  "name": "{{{Name}}}",
+  "type": "consumable",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "type": "{{Type}}",
+    "uses": {
+      "value": "{{Uses}}",
+      "min": "{{Uses}}",
+      "max": "{{Uses}}"
+    },
+    "worth": "{{Worth}}",
+    "rank": "{{Rank}}",
+    "effect": "{{Effect}}"
+  }
+}

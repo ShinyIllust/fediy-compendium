@@ -1,0 +1,10 @@
+{
+  "name": "{{Name}}",
+  "type": "equipment",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "worth": "{{Worth}}",
+    "rank": "{{Rank}}",
+    "effect": "{{{Effect}}}"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "{{{Name}}}",
+  "type": "staff",
+  "img": "systems/fediy-compendium/assets/weapontypes/{{Type}}.png",
+  "system": {
+    "type": "{{Type}}",
+    "hit": "{{Hit}}",
+    "hittype": "{{HitType}}",
+    "pc": "{{PC}}",
+    "rng": {
+      "value": "{{RngMin}}",
+      "min": "{{RngMin}}",
+      "max": "{{RngMax}}"
+    },
+    "worth": "{{Worth}}",
+    "rank": "{{Rank}}",
+    "cost": "{{Cost}}",
+    "exp": "{{Exp}}",
+    "baseheal": "{{BaseHeal}}",
+    "magratio": "{{MagRatio}}",
+    "case": "{{Case}}",
+    "target": "{{{Target}}}",
+    "effect": "{{{Effect}}}"
+  }
+}

@@ -1,0 +1,221 @@
+<div class="sheet-body">
+  <div class="sheet-content">
+    <header>
+      <table>
+        <tr>
+          <td>
+            <img class="unit-sprite" alt="Unit Sprite" src="{{document.img}}" data-action="editImage" data-edit="img" title="{{document.name}}" />          
+          </td>
+          <td>
+            <h1><input type="text" class="sheet-header" name="name" value="{{document.name}}" /></h1>
+          </td>
+        </tr>
+
+      </table>
+      <table>
+        <tr>
+          <th>
+            <p>Weapons</p>
+          </th>
+          <th>
+            <p>Staves</p>
+          </th>
+          <th>
+            <p>Consumables</p>
+          </th>
+          <th>
+            <p>Equipment</p>
+          </th>
+          <th>
+            <p>Abilities</p>
+          </th>
+        </tr>
+        <tr>
+          <td>
+            <ul>
+              {{#each items.weapons as |item|}}
+              <li class="item" data-item-id="{{item.id}}">
+                <a class="item-name"><img class="weapon-icon" alt="{{item.system.type}}" src="{{item.img}}"/>{{item.name}}</a>
+                <a type="button" class="item-delete">
+                  <i class="fas fa-trash"></i>
+                </a>
+              </li>
+              {{/each}}
+            </ul>
+          </td>
+          <td>
+            <ul>
+              {{#each items.staves as |item|}}
+              <li class="item" data-item-id="{{item.id}}">
+                <a class="item-name"><img class="weapon-icon" alt="{{item.system.type}}" src="{{item.img}}"/>{{item.name}}</a>
+                <a type="button" class="item-delete">
+                  <i class="fas fa-trash"></i>
+                </a>
+              </li>
+              {{/each}}
+            </ul>
+          </td>
+          <td>
+            <ul>
+              {{#each items.consumables as |item|}}
+              <li class="item" data-item-id="{{item.id}}">
+                <a class="item-name">{{item.name}}</a>
+                <a type="button" class="item-delete">
+                  <i class="fas fa-trash"></i>
+                </a>
+              </li>
+              {{/each}}
+            </ul>
+          </td>
+          <td>
+            <ul>
+              {{#each items.equipment as |item|}}
+              <li class="item" data-item-id="{{item.id}}">
+                <a class="item-name">{{item.name}}</a>
+                <a type="button" class="item-delete">
+                  <i class="fas fa-trash"></i>
+                </a>
+              </li>
+              {{/each}}
+            </ul>
+          </td>
+          <td>
+            <ul>
+              {{#each items.abilities as |item|}}
+              <li class="item" data-item-id="{{item.id}}">
+                <a class="item-name">{{item.name}}</a>
+                <a type="button" class="item-delete">
+                  <i class="fas fa-trash"></i>
+                </a>
+              </li>
+              {{/each}}
+            </ul>
+          </td>
+        </tr>
+      </table>
+    </header>
+    <table>
+      <tr>
+        <td>
+          <table>
+            <tr>
+              <th>{{localize "fediy.unit.class"}}</th>
+              <th colspan="2">
+                <input type="text" name="system.class" value="{{system.class}}" />
+              </th>
+            </tr>
+
+            <tr>
+              <th>{{localize "fediy.unit.lvl"}}</th>
+              <th><input type="number" name="system.level" value="{{system.level}}" /></th>
+              <th>Promoted: <input type="number" name="system.promoted" value="{{system.promoted}}" /></th>
+            </tr>
+
+            <tr>
+              <th>{{localize "fediy.unit.hp"}}</th>
+              <th><input type="number" name="system.hp.value" value="{{system.hp.value}}" /></th>
+              <th>{{system.hp.max}}</th>
+            </tr>
+
+            <tr>
+              <th>{{localize "fediy.unit.lp"}}</th>
+              <th><input type="number" name="system.lp.value" value="{{system.lp.value}}" /></th>
+              <th><input type="number" name="system.lp.max" value="{{system.lp.max}}" /></th>
+            </tr>
+
+            <tr>
+              <th>{{localize "fediy.unit.exp"}}</th>
+              <th><input type="number" name="system.exp.value" value="{{system.exp.value}}" /></th>
+              <th><input type="number" name="system.exp.max" value="{{system.exp.max}}" /></th>
+            </tr>
+
+            <tr>
+              <th>{{localize "fediy.unit.growth"}}</th>
+              <th colspan="2">{{localize "fediy.unit.stat"}}</th>
+            </tr>
+
+            <tr>
+              <th><input type="number" name="system.hpgrowth" value="{{system.hpgrowth}}" /></th>
+              <th>{{localize "fediy.unit.hp"}}</th>
+              <th><input type="number" name="system.hp.max" value="{{system.hp.max}}" /></th>
+            </tr>
+
+            <tr>
+              <th><input type="number" name="system.strengthgrowth" value="{{system.strengthgrowth}}" /></th>
+              <th>{{localize "fediy.unit.strength"}}</th>
+              <th><input type="number" name="system.strength" value="{{system.strength}}" /></th>
+            </tr>
+
+            <tr>
+              <th><input type="number" name="system.magicgrowth" value="{{system.magicgrowth}}" /></th>
+              <th>{{localize "fediy.unit.magic"}}</th>
+              <th><input type="number" name="system.magic" value="{{system.magic}}" /></th>
+            </tr>
+
+            <tr>
+              <th><input type="number" name="system.skillgrowth" value="{{system.skillgrowth}}" /></th>
+              <th>{{localize "fediy.unit.skill"}}</th>
+              <th><input type="number" name="system.skill" value="{{system.skill}}" /></th>
+            </tr>
+
+            <tr>
+              <th><input type="number" name="system.speedgrowth" value="{{system.speedgrowth}}" /></th>
+              <th>{{localize "fediy.unit.speed"}}</th>
+              <th><input type="number" name="system.speed" value="{{system.speed}}" /></th>
+            </tr>
+
+            <tr>
+              <th><input type="number" name="system.luckgrowth" value="{{system.luckgrowth}}" /></th>
+              <th>{{localize "fediy.unit.luck"}}</th>
+              <th><input type="number" name="system.luck" value="{{system.luck}}" /></th>
+            </tr>
+
+            <tr>
+              <th><input type="number" name="system.defensegrowth" value="{{system.defensegrowth}}" /></th>
+              <th>{{localize "fediy.unit.defense"}}</th>
+              <th><input type="number" name="system.defense" value="{{system.defense}}" /></th>
+            </tr>
+
+            <tr>
+              <th><input type="number" name="system.resistancegrowth" value="{{system.resistancegrowth}}" /></th>
+              <th>{{localize "fediy.unit.resistance"}}</th>
+              <th><input type="number" name="system.resistance" value="{{system.resistance}}" /></th>
+            </tr>
+
+            <tr>
+              <th><input type="number" name="system.movementgrowth" value="{{system.movementgrowth}}" /></th>
+              <th>{{localize "fediy.unit.movement"}}</th>
+              <th><input type="number" name="system.movement" value="{{system.movement}}" /></th>
+            </tr>
+          </table>
+        </td>
+        <td>
+          <table>
+            <tr>
+              <th colspan="2">{{localize "fediy.unit.evasion"}}</th>
+              <th>{{system.evasion}}</th>
+            </tr>
+            <tr>
+              <th colspan="2">{{localize "fediy.unit.criticalAvoid"}}</th>
+              <th>{{system.criticalAvoid}}</th>
+            </tr>
+            <tr>
+              <th colspan="2">{{localize "fediy.unit.staffResistance"}}</th>
+              <th>{{system.staffResistance}}</th>
+            </tr>
+            <tr>
+              <th colspan="3">{{localize "fediy.unit.types"}}</th>
+            </tr>
+            {{#each system.types as |checked i|}}
+            <tr>
+              <th colspan="2"><img src="systems/fediy/assets/type{{i}}.png"></th>
+              <th>
+                <input type="checkbox" name="system.types.{{i}}" value="true" {{#if checked}}checked{{/if}} />
+              </th>
+            </tr>
+            {{/each}}
+          </table>
+        </td>
+      </tr>
+  </div>
+</div>

@@ -1,0 +1,118 @@
+{
+    "fediy": {
+        "weaponType": {
+            "sword": "Sword",
+            "lance": "Lance",
+            "axe": "Axe",
+            "bow": "Bow",
+            "dagger": "Dagger",
+            "siege": "Siege Weapon",
+            "strike": "Strike",
+            "bite": "Bite",
+            "breath": "Breath",
+            "light": "Light Tome",
+            "anima": "Anima Tome",
+            "dark": "Dark Tome",
+            "staff": "Staff",
+            "lightStaff": "Light Staff",
+            "animaStaff": "Anima Staff",
+            "darkStaff": "Dark Staff"
+        },
+        "base": {
+            "worth": "Worth",
+            "rank": "Rank",
+            "tier": "Tier",
+            "effect": "Effect"
+        },
+        "main": {
+            "hit": "Hit",
+            "rng": "Range",
+            "type": "Type"
+        },
+        "weapon": {
+            "stat": "Stat",
+            "damage": "Damage Type",
+            "might": "Might",
+            "as": "Attack Speed",
+            "crit": "Crit",
+            "effective": "Effective Against:"
+        },
+        "stat": {
+            "strength": "Strength",
+            "magic": "Magic"
+        },
+        "damage": {
+            "physical": "Physical",
+            "magical": "Magical",
+            "true": "True"
+        },
+        "equipment": {
+            "def": "Defense",
+            "res": "Resistance",
+            "block": "Block"
+        },
+        "consumable": {
+            "type": "Type",
+            "uses": "Uses"
+        },
+        "staff": {
+            "pc": "Persistence Cost",
+            "cost": "HP Cost",
+            "exp": "Exp Gained",
+            "baseheal": "Base Heal",
+            "magratio": "Magic Rate",
+            "healing": "Healing",
+            "damage":"Damage",
+            "target": "Target",
+            "boon": "Staff Boon Effect",
+            "effect": "Effect"
+        },
+        "ability": {
+            "type": "Ability Type",
+            "weight": "Weight",
+            "recharge": "Recharge",
+            "effect": "Effect",
+            "trigger": "Trigger"
+        },
+
+        "unit":{
+            "name": "Name",
+            "lvl": "Level",
+            "class": "Class",
+            "exp": "Experience",
+            "lp": "Luck Points",
+            "hp": "HP",
+            "strength": "Strength",
+            "magic": "Magic",
+            "skill": "Skill",
+            "speed": "Speed",
+            "luck": "Luck",
+            "defense": "Defense",
+            "resistance": "Resistance",
+            "movement": "Movement",
+            "growth": "Growth",
+            "stat": "Stat",
+            "hpgrowth": "HP Growth",
+            "strengthgrowth": "Strength Growth",
+            "magicgrowth": "Magic Growth",
+            "skillgrowth": "Skill Growth",
+            "speedgrowth": "Speed Growth",
+            "luckgrowth": "Luck Growth",
+            "defensegrowth": "Defense Growth",
+            "resistancegrowth": "Resistance Growth",
+            "movementgrowth": "Movement Growth",
+            "promoted": "Promoted",
+            "types": "Types",
+            "armored": "Armored",
+            "beast": "Beast",
+            "flier": "Flier",
+            "dragon": "Dragon",
+            "magical": "Magical",
+            "feral": "Feral",
+            "monster": "Monster",
+            "evasion": "Evasion",
+            "criticalAvoid": "Critical Avoid",
+            "staffResistance": "Staff Resistance"
+        }
+    }
+}

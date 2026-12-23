@@ -1,0 +1,17 @@
+{
+    "name": "{{{Name}}}",
+    "type": "ability",
+    "img": "icons/svg/card-hand.svg",
+    "system": {
+        "type": "{{Type}}",
+        "subtype": "{{Subtype}}",
+        "weight": {{Weight}},
+        "recharge": {{Recharge}},
+        "rechargevalue": "{{RechargeValue}}",
+        "rechargemod": "{{RechargeMod}}",
+        "effect": "{{{Effect}}}",
+        "trigger": "{{{Trigger}}}",
+        "ready": true,
+        "sp": 0
+    }
+}
