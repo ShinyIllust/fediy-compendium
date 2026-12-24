@@ -13,6 +13,7 @@ import StaffData from "./module/item/StaffData.js";
 import EquipmentData from "./module/item/EquipmentData.js";
 import ConsumableData from "./module/item/ConsumableData.js";
 import AbilityData from "./module/item/AbilityData.js";
+import CalculatorApp from "./calculators/stat-calculator-app.js";
 
 Hooks.once("init", async function () {
   console.log("fediy | Initialising FE DIY System");
@@ -311,7 +312,16 @@ Hooks.once("init", async function () {
   });
 
   console.log("fediy | Custom sheets registered");
+
+  CONFIG.fediy.classes = await foundry.utils.fetchJsonWithTimeout("systems/fediy-compendium/data/classes.json");
+  console.log("fediy | Classes loaded");
   
+});
+
+Hooks.once("init", () => {
+  game.fediy = {
+    CalculatorApp
+  };
 });
 
 

@@ -1,0 +1,87 @@
+<form>
+    <h2>Generic Builder</h2>
+    <table>
+        <tr>
+            <th width="50%">
+                <label>Name</label>
+                <input type="text" name="name" value="{{formData.name}}">
+                <label>Level</label>
+                <input type="number" name="level" value="{{formData.level}}">
+                <label>Class</label>
+                <select name="class">
+                    {{#each classes}}
+                    <option value="{{id}}" {{#if selected}}selected{{/if}}>
+                        {{name}}
+                    </option>
+                    {{/each}}
+                </select>
+                <label>Color</label>
+                <select name="color">
+                    <option value="Blue" {{#if (eq formData.color "Blue" )}}selected{{/if}}>Blue</option>
+                    <option value="Green" {{#if (eq formData.color "Green" )}}selected{{/if}}>Green</option>
+                    <option value="Red" {{#if (eq formData.color "Red" )}}selected{{/if}}>Red</option>
+                    <option value="Purple" {{#if (eq formData.color "Purple" )}}selected{{/if}}>Purple</option>
+                </select>
+            </th>
+            <th width="50%">
+                <img width="128px" height="128px" src="{{classImage}}"/>
+            </th>
+        </tr>
+    </table>
+
+    <hr>
+
+    <h2>Bonus</h2>
+    <table>
+        <tr>
+            <th>HP</th>
+            <th>Strength</th>
+            <th>Magic</th>
+            <th>Skill</th>
+            <th>Speed</th>
+            <th>Luck</th>
+            <th>Defense</th>
+            <th>Resistance</th>
+            <th>Movement</th>
+        </tr>
+        <tr>
+            <th><input type="number" name="bonus.hp" value="{{formData.bonus.hp}}"></th>
+            <th><input type="number" name="bonus.strength" value="{{formData.bonus.strength}}"></th>
+            <th><input type="number" name="bonus.magic" value="{{formData.bonus.magic}}"></th>
+            <th><input type="number" name="bonus.skill" value="{{formData.bonus.skill}}"></th>
+            <th><input type="number" name="bonus.speed" value="{{formData.bonus.speed}}"></th>
+            <th><input type="number" name="bonus.luck" value="{{formData.bonus.luck}}"></th>
+            <th><input type="number" name="bonus.defense" value="{{formData.bonus.defense}}"></th>
+            <th><input type="number" name="bonus.resistance" value="{{formData.bonus.resistance}}"></th>
+            <th><input type="number" name="bonus.movement" value="{{formData.bonus.movement}}"></th>
+        </tr>
+    </table>
+
+    <h2>Stats</h2>
+    <table>
+        <tr>
+            <th>HP</th>
+            <th>Strength</th>
+            <th>Magic</th>
+            <th>Skill</th>
+            <th>Speed</th>
+            <th>Luck</th>
+            <th>Defense</th>
+            <th>Resistance</th>
+            <th>Movement</th>
+        </tr>
+        <tr>
+            <th>{{stats.hp}}</th>
+            <th>{{stats.strength}}</th>
+            <th>{{stats.magic}}</th>
+            <th>{{stats.skill}}</th>
+            <th>{{stats.speed}}</th>
+            <th>{{stats.luck}}</th>
+            <th>{{stats.defense}}</th>
+            <th>{{stats.resistance}}</th>
+            <th>{{stats.movement}}</th>
+        </tr>
+    </table>
+
+    <button type="button" data-action="export">Export Generic</button>
+</form>

@@ -1,0 +1,1819 @@
+{
+	"Archer": {
+		"system": {
+			"hp": 20,
+			"strength": 8,
+			"magic": 1,
+			"skill": 9,
+			"speed": 6,
+			"luck": 5,
+			"defense": 6,
+			"resistance": 3,
+			"movement": 5,
+			"tags": [
+				false,
+				false,
+				false,
+				false,
+				false,
+				false,
+				false,
+				true 
+			]
+		}
+	}, 
+	"Barbarian": {
+		"system": {
+			"hp": 30,
+			"strength": 10,
+			"magic": 1,
+			"skill": 4,
+			"speed": 7,
+			"luck": 4,
+			"defense": 6,
+			"resistance": 1,
+			"movement": 5,
+			"tags": [
+				false,
+				false,
+				false,
+				false,
+				false,
+				false,
+				false,
+				true 
+			]
+		}
+	}, 
+	"Cavalier (Axe)": {
+		"system": {
+			"hp": 24,
+			"strength": 9,
+			"magic": 1,
+			"skill": 5,
+			"speed": 5,
+			"luck": 4,
+			"defense": 7,
+			"resistance": 1,
+			"movement": 7,
+			"tags": [
+				false,
+				true,
+				false,
+				false,
+				false,
+				false,
+				false,
+				false 
+			]
+		}
+	}, 
+	"Cavalier (Lance)": {
+		"system": {
+			"hp": 24,
+			"strength": 8,
+			"magic": 1,
+			"skill": 6,
+			"speed": 6,
+			"luck": 4,
+			"defense": 6,
+			"resistance": 1,
+			"movement": 7,
+			"tags": [
+				false,
+				true,
+				false,
+				false,
+				false,
+				false,
+				false,
+				false 
+			]
+		}
+	}, 
+	"Cavalier (Sword)": {
+		"system": {
+			"hp": 24,
+			"strength": 7,
+			"magic": 1,
+			"skill": 7,
+			"speed": 7,
+			"luck": 4,
+			"defense": 5,
+			"resistance": 1,
+			"movement": 7,
+			"tags": [
+				false,
+				true,
+				false,
+				false,
+				false,
+				false,
+				false,
+				false 
+			]
+		}
+	}, 
+	"Cleric": {
+		"system": {
+			"hp": 16,
+			"strength": 1,
+			"magic": 7,
+			"skill": 7,
+			"speed": 6,
+			"luck": 8,
+			"defense": 1,
+			"resistance": 8,
+			"movement": 5,
+			"tags": [
+				false,
+				false,
+				false,
+				false,
+				true,
+				false,
+				false,
+				true 
+			]
+		}
+	}, 
+	"Devout": {
+		"system": {
+			"hp": 16,
+			"strength": 1,
+			"magic": 7,
+			"skill": 9,
+			"speed": 9,
+			"luck": 6,
+			"defense": 1,
+			"resistance": 5,
+			"movement": 5,
+			"tags": [
+				false,
+				false,
+				false,
+				false,
+				true,
+				false,
+				false,
+				true 
+			]
+		}
+	}, 
+	"Druid": {
+		"system": {
+			"hp": 20,
+			"strength": 1,
+			"magic": 10,
+			"skill": 6,
+			"speed": 7,
+			"luck": 2,
+			"defense": 4,
+			"resistance": 6,
+			"movement": 5,
+			"tags": [
+				false,
+				false,
+				false,
+				false,
+				true,
+				false,
+				false,
+				true 
+			]
+		}
+	}, 
+	"Fighter": {
+		"system": {
+			"hp": 24,
+			"strength": 8,
+			"magic": 1,
+			"skill": 7,
+			"speed": 7,
+			"luck": 5,
+			"defense": 7,
+			"resistance": 1,
+			"movement": 5,
+			"tags": [
+				false,
+				false,
+				false,
+				false,
+				false,
+				false,
+				false,
+				true 
+			]
+		}
+	}, 
+	"Great Knight (Axe)": {
+		"system": {
+			"hp": 28,
+			"strength": 10,
+			"magic": 1,
+			"skill": 6,
+			"speed": 1,
+			"luck": 4,
+			"defense": 9,
+			"resistance": 1,
+			"movement": 6,
+			"tags": [
+				true,
+				true,
+				false,
+				false,
+				false,
+				false,
+				false,
+				false 
+			]
+		}
+	}, 
+	"Great Knight (Lance)": {
+		"system": {
+			"hp": 26,
+			"strength": 9,
+			"magic": 1,
+			"skill": 6,
+			"speed": 3,
+			"luck": 4,
+			"defense": 9,
+			"resistance": 1,
+			"movement": 6,
+			"tags": [
+				true,
+				true,
+				false,
+				false,
+				false,
+				false,
+				false,
+				false 
+			]
+		}
+	}, 
+	"Great Knight (Sword)": {
+		"system": {
+			"hp": 24,
+			"strength": 8,
+			"magic": 1,
+			"skill": 6,
+			"speed": 5,
+			"luck": 4,
+			"defense": 9,
+			"resistance": 1,
+			"movement": 6,
+			"tags": [
+				true,
+				true,
+				false,
+				false,
+				false,
+				false,
+				false,
+				false 
+			]
+		}
+	}, 
+	"Griffon Bandit": {
+		"system": {
+			"hp": 24,
+			"strength": 9,
+			"magic": 1,
+			"skill": 6,
+			"speed": 5,
+			"luck": 4,
+			"defense": 6,
+			"resistance": 1,
+			"movement": 7,
+			"tags": [
+				false,
+				true,
+				true,
+				false,
+				false,
+				false,
+				false,
+				false 
+			]
+		}
+	}, 
+	"Griffon Knight": {
+		"system": {
+			"hp": 20,
+			"strength": 7,
+			"magic": 1,
+			"skill": 8,
+			"speed": 7,
+			"luck": 4,
+			"defense": 6,
+			"resistance": 1,
+			"movement": 7,
+			"tags": [
+				false,
+				true,
+				true,
+				false,
+				false,
+				false,
+				false,
+				false 
+			]
+		}
+	}, 
+	"Heavy Bowman": {
+		"system": {
+			"hp": 26,
+			"strength": 9,
+			"magic": 1,
+			"skill": 10,
+			"speed": 3,
+			"luck": 5,
+			"defense": 8,
+			"resistance": 3,
+			"movement": 4,
+			"tags": [
+				true,
+				false,
+				false,
+				false,
+				false,
+				false,
+				false,
+				false 
+			]
+		}
+	}, 
+	"Hunter": {
+		"system": {
+			"hp": 18,
+			"strength": 8,
+			"magic": 1,
+			"skill": 8,
+			"speed": 9,
+			"luck": 6,
+			"defense": 4,
+			"resistance": 3,
+			"movement": 5,
+			"tags": [
+				false,
+				false,
+				false,
+				false,
+				false,
+				false,
+				false,
+				true 
+			]
+		}
+	}, 
+	"Knight (Axe)": {
+		"system": {
+			"hp": 30,
+			"strength": 10,
+			"magic": 1,
+			"skill": 7,
+			"speed": 3,
+			"luck": 5,
+			"defense": 10,
+			"resistance": 1,
+			"movement": 4,
+			"tags": [
+				true,
+				false,
+				false,
+				false,
+				false,
+				false,
+				false,
+				false 
+			]
+		}
+	}, 
+	"Knight (Lance)": {
+		"system": {
+			"hp": 28,
+			"strength": 9,
+			"magic": 1,
+			"skill": 7,
+			"speed": 4,
+			"luck": 5,
+			"defense": 10,
+			"resistance": 2,
+			"movement": 4,
+			"tags": [
+				true,
+				false,
+				false,
+				false,
+				false,
+				false,
+				false,
+				false 
+			]
+		}
+	}, 
+	"Knight (Sword)": {
+		"system": {
+			"hp": 26,
+			"strength": 8,
+			"magic": 1,
+			"skill": 7,
+			"speed": 5,
+			"luck": 5,
+			"defense": 10,
+			"resistance": 3,
+			"movement": 4,
+			"tags": [
+				true,
+				false,
+				false,
+				false,
+				false,
+				false,
+				false,
+				false 
+			]
+		}
+	}, 
+	"Mage": {
+		"system": {
+			"hp": 18,
+			"strength": 1,
+			"magic": 7,
+			"skill": 7,
+			"speed": 7,
+			"luck": 5,
+			"defense": 4,
+			"resistance": 6,
+			"movement": 5,
+			"tags": [
+				false,
+				false,
+				false,
+				false,
+				true,
+				false,
+				false,
+				true 
+			]
+		}
+	}, 
+	"Malig. Knight": {
+		"system": {
+			"hp": 18,
+			"strength": 1,
+			"magic": 7,
+			"skill": 6,
+			"speed": 6,
+			"luck": 2,
+			"defense": 4,
+			"resistance": 7,
+			"movement": 7,
+			"tags": [
+				false,
+				false,
+				true,
+				true,
+				true,
+				false,
+				false,
+				false 
+			]
+		}
+	}, 
+	"Mercenary": {
+		"system": {
+			"hp": 20,
+			"strength": 7,
+			"magic": 1,
+			"skill": 8,
+			"speed": 8,
+			"luck": 5,
+			"defense": 6,
+			"resistance": 3,
+			"movement": 5,
+			"tags": [
+				false,
+				false,
+				false,
+				false,
+				false,
+				false,
+				false,
+				true 
+			]
+		}
+	}, 
+	"Militia": {
+		"system": {
+			"hp": 20,
+			"strength": 7,
+			"magic": 2,
+			"skill": 5,
+			"speed": 8,
+			"luck": 6,
+			"defense": 6,
+			"resistance": 4,
+			"movement": 5,
+			"tags": [
+				false,
+				false,
+				false,
+				false,
+				false,
+				false,
+				false,
+				true 
+			]
+		}
+	}, 
+	"Myrmidon": {
+		"system": {
+			"hp": 18,
+			"strength": 5,
+			"magic": 2,
+			"skill": 10,
+			"speed": 10,
+			"luck": 6,
+			"defense": 3,
+			"resistance": 3,
+			"movement": 5,
+			"tags": [
+				false,
+				false,
+				false,
+				false,
+				false,
+				false,
+				false,
+				true 
+			]
+		}
+	}, 
+	"Nomad": {
+		"system": {
+			"hp": 20,
+			"strength": 6,
+			"magic": 1,
+			"skill": 7,
+			"speed": 8,
+			"luck": 4,
+			"defense": 5,
+			"resistance": 3,
+			"movement": 7,
+			"tags": [
+				false,
+				true,
+				false,
+				false,
+				false,
+				false,
+				false,
+				false 
+			]
+		}
+	}, 
+	"Outlaw": {
+		"system": {
+			"hp": 16,
+			"strength": 5,
+			"magic": 4,
+			"skill": 5,
+			"speed": 9,
+			"luck": 6,
+			"defense": 4,
+			"resistance": 5,
+			"movement": 6,
+			"tags": [
+				false,
+				false,
+				false,
+				false,
+				false,
+				false,
+				false,
+				true 
+			]
+		}
+	}, 
+	"Phantom": {
+		"system": {
+			"hp": 16,
+			"strength": 1,
+			"magic": 5,
+			"skill": 9,
+			"speed": 9,
+			"luck": 3,
+			"defense": 3,
+			"resistance": 6,
+			"movement": 6,
+			"tags": [
+				false,
+				false,
+				false,
+				false,
+				true,
+				false,
+				false,
+				true 
+			]
+		}
+	}, 
+	"Pegasus Duelist": {
+		"system": {
+			"hp": 18,
+			"strength": 6,
+			"magic": 2,
+			"skill": 6,
+			"speed": 10,
+			"luck": 5,
+			"defense": 3,
+			"resistance": 3,
+			"movement": 7,
+			"tags": [
+				false,
+				true,
+				true,
+				false,
+				false,
+				false,
+				false,
+				false 
+			]
+		}
+	}, 
+	"Pegasus Knight": {
+		"system": {
+			"hp": 20,
+			"strength": 7,
+			"magic": 2,
+			"skill": 5,
+			"speed": 8,
+			"luck": 5,
+			"defense": 4,
+			"resistance": 3,
+			"movement": 7,
+			"tags": [
+				false,
+				true,
+				true,
+				false,
+				false,
+				false,
+				false,
+				false 
+			]
+		}
+	}, 
+	"Prodigy": {
+		"system": {
+			"hp": 18,
+			"strength": 3,
+			"magic": 9,
+			"skill": 5,
+			"speed": 7,
+			"luck": 5,
+			"defense": 4,
+			"resistance": 4,
+			"movement": 5,
+			"tags": [
+				false,
+				false,
+				false,
+				false,
+				true,
+				false,
+				false,
+				true 
+			]
+		}
+	}, 
+	"Rogue": {
+		"system": {
+			"hp": 18,
+			"strength": 5,
+			"magic": 1,
+			"skill": 8,
+			"speed": 10,
+			"luck": 7,
+			"defense": 3,
+			"resistance": 3,
+			"movement": 6,
+			"tags": [
+				false,
+				false,
+				false,
+				false,
+				false,
+				false,
+				false,
+				true 
+			]
+		}
+	}, 
+	"Scholar": {
+		"system": {
+			"hp": 16,
+			"strength": 1,
+			"magic": 7,
+			"skill": 10,
+			"speed": 6,
+			"luck": 5,
+			"defense": 2,
+			"resistance": 7,
+			"movement": 5,
+			"tags": [
+				false,
+				false,
+				false,
+				false,
+				true,
+				false,
+				false,
+				true 
+			]
+		}
+	}, 
+	"Seraph Knight": {
+		"system": {
+			"hp": 14,
+			"strength": 1,
+			"magic": 6,
+			"skill": 5,
+			"speed": 9,
+			"luck": 6,
+			"defense": 1,
+			"resistance": 7,
+			"movement": 7,
+			"tags": [
+				false,
+				true,
+				true,
+				false,
+				true,
+				false,
+				false,
+				false 
+			]
+		}
+	}, 
+	"Shaman": {
+		"system": {
+			"hp": 22,
+			"strength": 1,
+			"magic": 7,
+			"skill": 6,
+			"speed": 4,
+			"luck": 3,
+			"defense": 6,
+			"resistance": 8,
+			"movement": 5,
+			"tags": [
+				false,
+				false,
+				false,
+				false,
+				true,
+				false,
+				false,
+				true 
+			]
+		}
+	}, 
+	"Soldier": {
+		"system": {
+			"hp": 22,
+			"strength": 7,
+			"magic": 1,
+			"skill": 7,
+			"speed": 7,
+			"luck": 5,
+			"defense": 7,
+			"resistance": 3,
+			"movement": 5,
+			"tags": [
+				false,
+				false,
+				false,
+				false,
+				false,
+				false,
+				false,
+				true 
+			]
+		}
+	}, 
+	"Strategist": {
+		"system": {
+			"hp": 18,
+			"strength": 1,
+			"magic": 6,
+			"skill": 6,
+			"speed": 6,
+			"luck": 5,
+			"defense": 4,
+			"resistance": 5,
+			"movement": 7,
+			"tags": [
+				false,
+				true,
+				false,
+				false,
+				true,
+				false,
+				false,
+				false 
+			]
+		}
+	}, 
+	"Templar": {
+		"system": {
+			"hp": 22,
+			"strength": 3,
+			"magic": 10,
+			"skill": 6,
+			"speed": 2,
+			"luck": 5,
+			"defense": 6,
+			"resistance": 7,
+			"movement": 4,
+			"tags": [
+				true,
+				false,
+				false,
+				false,
+				true,
+				false,
+				false,
+				false 
+			]
+		}
+	}, 
+	"Thug": {
+		"system": {
+			"hp": 28,
+			"strength": 7,
+			"magic": 1,
+			"skill": 7,
+			"speed": 7,
+			"luck": 4,
+			"defense": 5,
+			"resistance": 3,
+			"movement": 5,
+			"tags": [
+				false,
+				false,
+				false,
+				false,
+				false,
+				false,
+				false,
+				true 
+			]
+		}
+	}, 
+	"Trickster": {
+		"system": {
+			"hp": 18,
+			"strength": 4,
+			"magic": 4,
+			"skill": 5,
+			"speed": 7,
+			"luck": 7,
+			"defense": 3,
+			"resistance": 7,
+			"movement": 6,
+			"tags": [
+				false,
+				false,
+				false,
+				false,
+				false,
+				false,
+				false,
+				true 
+			]
+		}
+	}, 
+	"Troubadour": {
+		"system": {
+			"hp": 16,
+			"strength": 1,
+			"magic": 6,
+			"skill": 5,
+			"speed": 9,
+			"luck": 5,
+			"defense": 2,
+			"resistance": 6,
+			"movement": 7,
+			"tags": [
+				false,
+				true,
+				false,
+				false,
+				true,
+				false,
+				false,
+				false 
+			]
+		}
+	}, 
+	"War Cleric": {
+		"system": {
+			"hp": 20,
+			"strength": 4,
+			"magic": 7,
+			"skill": 6,
+			"speed": 2,
+			"luck": 8,
+			"defense": 6,
+			"resistance": 7,
+			"movement": 4,
+			"tags": [
+				true,
+				false,
+				false,
+				false,
+				true,
+				false,
+				false,
+				false 
+			]
+		}
+	}, 
+	"Wyvern Brute": {
+		"system": {
+			"hp": 24,
+			"strength": 9,
+			"magic": 1,
+			"skill": 6,
+			"speed": 4,
+			"luck": 4,
+			"defense": 7,
+			"resistance": 1,
+			"movement": 7,
+			"tags": [
+				false,
+				false,
+				true,
+				true,
+				false,
+				false,
+				false,
+				false 
+			]
+		}
+	}, 
+	"Wyvern Knight": {
+		"system": {
+			"hp": 22,
+			"strength": 7,
+			"magic": 1,
+			"skill": 7,
+			"speed": 6,
+			"luck": 4,
+			"defense": 7,
+			"resistance": 1,
+			"movement": 7,
+			"tags": [
+				false,
+				false,
+				true,
+				true,
+				false,
+				false,
+				false,
+				false 
+			]
+		}
+	}, 
+	"Wyvern Warden": {
+		"system": {
+			"hp": 28,
+			"strength": 8,
+			"magic": 1,
+			"skill": 6,
+			"speed": 3,
+			"luck": 4,
+			"defense": 9,
+			"resistance": 1,
+			"movement": 6,
+			"tags": [
+				false,
+				false,
+				true,
+				true,
+				false,
+				false,
+				false,
+				false 
+			]
+		}
+	}, 
+	"Cat": {
+		"system": {
+			"hp": 18,
+			"strength": 7,
+			"magic": 1,
+			"skill": 9,
+			"speed": 9,
+			"luck": 7,
+			"defense": 5,
+			"resistance": 1,
+			"movement": 6,
+			"tags": [
+				false,
+				true,
+				false,
+				false,
+				false,
+				true,
+				false,
+				false 
+			]
+		}
+	}, 
+	"Wolf": {
+		"system": {
+			"hp": 24,
+			"strength": 8,
+			"magic": 1,
+			"skill": 8,
+			"speed": 7,
+			"luck": 5,
+			"defense": 6,
+			"resistance": 1,
+			"movement": 6,
+			"tags": [
+				false,
+				true,
+				false,
+				false,
+				false,
+				true,
+				false,
+				false 
+			]
+		}
+	}, 
+	"Tiger": {
+		"system": {
+			"hp": 28,
+			"strength": 9,
+			"magic": 1,
+			"skill": 6,
+			"speed": 5,
+			"luck": 5,
+			"defense": 7,
+			"resistance": 1,
+			"movement": 6,
+			"tags": [
+				false,
+				true,
+				false,
+				false,
+				false,
+				true,
+				false,
+				false 
+			]
+		}
+	}, 
+	"Rabbit": {
+		"system": {
+			"hp": 18,
+			"strength": 6,
+			"magic": 1,
+			"skill": 7,
+			"speed": 10,
+			"luck": 10,
+			"defense": 4,
+			"resistance": 1,
+			"movement": 6,
+			"tags": [
+				false,
+				true,
+				false,
+				false,
+				false,
+				true,
+				false,
+				false 
+			]
+		}
+	}, 
+	"Fox": {
+		"system": {
+			"hp": 18,
+			"strength": 2,
+			"magic": 7,
+			"skill": 6,
+			"speed": 8,
+			"luck": 6,
+			"defense": 3,
+			"resistance": 7,
+			"movement": 6,
+			"tags": [
+				false,
+				true,
+				false,
+				false,
+				false,
+				true,
+				false,
+				false 
+			]
+		}
+	}, 
+	"Horse": {
+		"system": {
+			"hp": 26,
+			"strength": 9,
+			"magic": 1,
+			"skill": 4,
+			"speed": 6,
+			"luck": 5,
+			"defense": 7,
+			"resistance": 1,
+			"movement": 7,
+			"tags": [
+				false,
+				true,
+				false,
+				false,
+				false,
+				true,
+				false,
+				false 
+			]
+		}
+	}, 
+	"Rhino": {
+		"system": {
+			"hp": 30,
+			"strength": 10,
+			"magic": 1,
+			"skill": 6,
+			"speed": 2,
+			"luck": 5,
+			"defense": 10,
+			"resistance": 1,
+			"movement": 5,
+			"tags": [
+				true,
+				true,
+				false,
+				false,
+				false,
+				true,
+				false,
+				false 
+			]
+		}
+	}, 
+	"Raven": {
+		"system": {
+			"hp": 18,
+			"strength": 6,
+			"magic": 1,
+			"skill": 10,
+			"speed": 10,
+			"luck": 6,
+			"defense": 4,
+			"resistance": 2,
+			"movement": 6,
+			"tags": [
+				false,
+				false,
+				true,
+				false,
+				false,
+				true,
+				false,
+				false 
+			]
+		}
+	}, 
+	"Hawk": {
+		"system": {
+			"hp": 26,
+			"strength": 8,
+			"magic": 1,
+			"skill": 7,
+			"speed": 7,
+			"luck": 5,
+			"defense": 6,
+			"resistance": 1,
+			"movement": 6,
+			"tags": [
+				false,
+				false,
+				true,
+				false,
+				false,
+				true,
+				false,
+				false 
+			]
+		}
+	}, 
+	"Condor": {
+		"system": {
+			"hp": 28,
+			"strength": 9,
+			"magic": 1,
+			"skill": 5,
+			"speed": 5,
+			"luck": 5,
+			"defense": 8,
+			"resistance": 3,
+			"movement": 5,
+			"tags": [
+				false,
+				false,
+				true,
+				false,
+				false,
+				true,
+				false,
+				false 
+			]
+		}
+	}, 
+	"Phoenix": {
+		"system": {
+			"hp": 18,
+			"strength": 2,
+			"magic": 6,
+			"skill": 8,
+			"speed": 8,
+			"luck": 5,
+			"defense": 2,
+			"resistance": 8,
+			"movement": 6,
+			"tags": [
+				false,
+				false,
+				true,
+				false,
+				false,
+				true,
+				false,
+				false 
+			]
+		}
+	}, 
+	"Blood Dragon": {
+		"system": {
+			"hp": 24,
+			"strength": 7,
+			"magic": 4,
+			"skill": 6,
+			"speed": 5,
+			"luck": 5,
+			"defense": 8,
+			"resistance": 5,
+			"movement": 5,
+			"tags": [
+				false,
+				false,
+				false,
+				true,
+				false,
+				true,
+				false,
+				false 
+			]
+		}
+	}, 
+	"Mage Dragon": {
+		"system": {
+			"hp": 22,
+			"strength": 1,
+			"magic": 10,
+			"skill": 6,
+			"speed": 4,
+			"luck": 5,
+			"defense": 5,
+			"resistance": 10,
+			"movement": 5,
+			"tags": [
+				false,
+				false,
+				false,
+				true,
+				false,
+				true,
+				false,
+				false 
+			]
+		}
+	}, 
+	"Serpentine Dragon": {
+		"system": {
+			"hp": 20,
+			"strength": 5,
+			"magic": 5,
+			"skill": 6,
+			"speed": 9,
+			"luck": 5,
+			"defense": 5,
+			"resistance": 3,
+			"movement": 6,
+			"tags": [
+				false,
+				false,
+				false,
+				true,
+				false,
+				true,
+				false,
+				false 
+			]
+		}
+	}, 
+	"Earth Dragon": {
+		"system": {
+			"hp": 30,
+			"strength": 10,
+			"magic": 4,
+			"skill": 6,
+			"speed": 1,
+			"luck": 5,
+			"defense": 10,
+			"resistance": 5,
+			"movement": 4,
+			"tags": [
+				true,
+				false,
+				false,
+				true,
+				false,
+				true,
+				false,
+				false 
+			]
+		}
+	}, 
+	"Divine Dragon": {
+		"system": {
+			"hp": 16,
+			"strength": 1,
+			"magic": 8,
+			"skill": 7,
+			"speed": 8,
+			"luck": 7,
+			"defense": 5,
+			"resistance": 8,
+			"movement": 5,
+			"tags": [
+				false,
+				false,
+				false,
+				true,
+				false,
+				true,
+				false,
+				false 
+			]
+		}
+	}, 
+	"Dark Dragon": {
+		"system": {
+			"hp": 28,
+			"strength": 8,
+			"magic": 8,
+			"skill": 6,
+			"speed": 3,
+			"luck": 1,
+			"defense": 8,
+			"resistance": 8,
+			"movement": 4,
+			"tags": [
+				true,
+				false,
+				false,
+				true,
+				false,
+				true,
+				false,
+				false 
+			]
+		}
+	}, 
+	"Revenant": {
+		"system": {
+			"hp": 30,
+			"strength": 10,
+			"magic": 3,
+			"skill": 8,
+			"speed": 4,
+			"luck": 1,
+			"defense": 8,
+			"resistance": 5,
+			"movement": 4,
+			"tags": [
+				false,
+				false,
+				false,
+				false,
+				false,
+				false,
+				true,
+				false 
+			]
+		}
+	}, 
+	"Ghoul": {
+		"system": {
+			"hp": 26,
+			"strength": 8,
+			"magic": 3,
+			"skill": 8,
+			"speed": 10,
+			"luck": 1,
+			"defense": 6,
+			"resistance": 3,
+			"movement": 5,
+			"tags": [
+				false,
+				false,
+				false,
+				false,
+				false,
+				false,
+				true,
+				false 
+			]
+		}
+	}, 
+	"Bonewalker": {
+		"system": {
+			"hp": 22,
+			"strength": 9,
+			"magic": 3,
+			"skill": 8,
+			"speed": 8,
+			"luck": 1,
+			"defense": 9,
+			"resistance": 3,
+			"movement": 5,
+			"tags": [
+				false,
+				false,
+				false,
+				false,
+				false,
+				false,
+				true,
+				false 
+			]
+		}
+	}, 
+	"Chimera": {
+		"system": {
+			"hp": 20,
+			"strength": 6,
+			"magic": 6,
+			"skill": 7,
+			"speed": 9,
+			"luck": 1,
+			"defense": 5,
+			"resistance": 4,
+			"movement": 6,
+			"tags": [
+				false,
+				true,
+				false,
+				false,
+				false,
+				false,
+				true,
+				false 
+			]
+		}
+	}, 
+	"Necrodragon": {
+		"system": {
+			"hp": 26,
+			"strength": 7,
+			"magic": 7,
+			"skill": 4,
+			"speed": 6,
+			"luck": 1,
+			"defense": 7,
+			"resistance": 7,
+			"movement": 5,
+			"tags": [
+				false,
+				false,
+				false,
+				true,
+				false,
+				false,
+				true,
+				false 
+			]
+		}
+	}, 
+	"Lich": {
+		"system": {
+			"hp": 24,
+			"strength": 1,
+			"magic": 9,
+			"skill": 7,
+			"speed": 7,
+			"luck": 1,
+			"defense": 6,
+			"resistance": 7,
+			"movement": 5,
+			"tags": [
+				false,
+				false,
+				false,
+				false,
+				true,
+				false,
+				true,
+				false 
+			]
+		}
+	}, 
+	"Lost Soul": {
+		"system": {
+			"hp": 20,
+			"strength": 1,
+			"magic": 8,
+			"skill": 9,
+			"speed": 9,
+			"luck": 1,
+			"defense": 2,
+			"resistance": 8,
+			"movement": 6,
+			"tags": [
+				false,
+				false,
+				false,
+				false,
+				true,
+				false,
+				true,
+				false 
+			]
+		}
+	}, 
+	"Banshee": {
+		"system": {
+			"hp": 24,
+			"strength": 1,
+			"magic": 10,
+			"skill": 8,
+			"speed": 6,
+			"luck": 1,
+			"defense": 2,
+			"resistance": 8,
+			"movement": 6,
+			"tags": [
+				false,
+				false,
+				false,
+				false,
+				true,
+				false,
+				true,
+				false 
+			]
+		}
+	}, 
+	"Bael": {
+		"system": {
+			"hp": 28,
+			"strength": 9,
+			"magic": 1,
+			"skill": 9,
+			"speed": 5,
+			"luck": 1,
+			"defense": 9,
+			"resistance": 4,
+			"movement": 5,
+			"tags": [
+				false,
+				false,
+				false,
+				false,
+				false,
+				false,
+				true,
+				false 
+			]
+		}
+	}, 
+	"Hellhound": {
+		"system": {
+			"hp": 26,
+			"strength": 7,
+			"magic": 3,
+			"skill": 7,
+			"speed": 10,
+			"luck": 1,
+			"defense": 5,
+			"resistance": 2,
+			"movement": 6,
+			"tags": [
+				false,
+				true,
+				false,
+				false,
+				false,
+				false,
+				true,
+				false 
+			]
+		}
+	}, 
+	"Cockatrice": {
+		"system": {
+			"hp": 20,
+			"strength": 7,
+			"magic": 7,
+			"skill": 10,
+			"speed": 9,
+			"luck": 1,
+			"defense": 2,
+			"resistance": 2,
+			"movement": 6,
+			"tags": [
+				false,
+				false,
+				true,
+				true,
+				false,
+				false,
+				true,
+				false 
+			]
+		}
+	}, 
+	"Gorgon": {
+		"system": {
+			"hp": 26,
+			"strength": 1,
+			"magic": 10,
+			"skill": 8,
+			"speed": 6,
+			"luck": 1,
+			"defense": 6,
+			"resistance": 7,
+			"movement": 5,
+			"tags": [
+				false,
+				false,
+				false,
+				false,
+				true,
+				false,
+				true,
+				false 
+			]
+		}
+	}, 
+	"Mogall": {
+		"system": {
+			"hp": 22,
+			"strength": 2,
+			"magic": 8,
+			"skill": 8,
+			"speed": 8,
+			"luck": 1,
+			"defense": 2,
+			"resistance": 8,
+			"movement": 6,
+			"tags": [
+				false,
+				false,
+				false,
+				false,
+				true,
+				false,
+				true,
+				false 
+			]
+		}
+	}, 
+	"Fallen One": {
+		"system": {
+			"hp": 24,
+			"strength": 3,
+			"magic": 8,
+			"skill": 8,
+			"speed": 6,
+			"luck": 1,
+			"defense": 4,
+			"resistance": 10,
+			"movement": 5,
+			"tags": [
+				false,
+				false,
+				false,
+				false,
+				true,
+				false,
+				true,
+				false 
+			]
+		}
+	}, 
+	"Golem": {
+		"system": {
+			"hp": 30,
+			"strength": 10,
+			"magic": 7,
+			"skill": 4,
+			"speed": 2,
+			"luck": 1,
+			"defense": 10,
+			"resistance": 7,
+			"movement": 4,
+			"tags": [
+				true,
+				false,
+				false,
+				false,
+				false,
+				false,
+				true,
+				false 
+			]
+		}
+	}, 
+	"Gargoyle": {
+		"system": {
+			"hp": 24,
+			"strength": 7,
+			"magic": 4,
+			"skill": 5,
+			"speed": 8,
+			"luck": 1,
+			"defense": 8,
+			"resistance": 5,
+			"movement": 6,
+			"tags": [
+				true,
+				false,
+				true,
+				false,
+				false,
+				false,
+				true,
+				false 
+			]
+		}
+	}, 
+	"Automaton (Humanoid)": {
+		"system": {
+			"hp": 26,
+			"strength": 7,
+			"magic": 7,
+			"skill": 7,
+			"speed": 7,
+			"luck": 1,
+			"defense": 7,
+			"resistance": 7,
+			"movement": 4,
+			"tags": [
+				true,
+				false,
+				false,
+				false,
+				false,
+				false,
+				true,
+				false 
+			]
+		}
+	}, 
+	"Automaton (Knight)": {
+		"system": {
+			"hp": 26,
+			"strength": 7,
+			"magic": 6,
+			"skill": 6,
+			"speed": 6,
+			"luck": 1,
+			"defense": 7,
+			"resistance": 6,
+			"movement": 6,
+			"tags": [
+				true,
+				false,
+				false,
+				false,
+				false,
+				false,
+				true,
+				false 
+			]
+		}
+	}
+}

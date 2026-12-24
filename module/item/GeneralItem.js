@@ -20,8 +20,8 @@ export default class GeneralItem extends Item {
 
       let effectiveMultiplier = 1;
       let effectiveCount = 0;
-      for (let i = 0; i < target.system.types.length; i++) {
-        if (target.system.types[i]) {
+      for (let i = 0; i < target.system.tags.length; i++) {
+        if (target.system.tags[i]) {
           if (effectiveMultiplier < this.system.effective[i]) {
             effectiveMultiplier = this.system.effective[i];
           }
@@ -747,7 +747,7 @@ export default class GeneralItem extends Item {
 
     // const soundEffect = await new Roll(`1d100`).evaluate();
     // if (soundEffect.total > 99 && target.system.hp.value === 0) {
-    //   if (!target.system.types[6]) {
+    //   if (!target.system.tags[6]) {
     //     AudioHelper.play({ src: "systems/fediy/assets/sounds/death.mp3", volume: 0.2, autoplay: true, loop: false }, true);
     //   } else {
     //     AudioHelper.play({ src: "systems/fediy/assets/sounds/death2.wav", volume: 0.2, autoplay: true, loop: false }, true);

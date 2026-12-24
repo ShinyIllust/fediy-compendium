@@ -108,7 +108,7 @@
             <tr>
               <th>{{localize "fediy.unit.lvl"}}</th>
               <th><input type="number" name="system.level" value="{{system.level}}" /></th>
-              <th>Promoted: <input type="number" name="system.promoted" value="{{system.promoted}}" /></th>
+              <th></th>
             </tr>
 
             <tr>
@@ -120,7 +120,7 @@
             <tr>
               <th>{{localize "fediy.unit.lp"}}</th>
               <th><input type="number" name="system.lp.value" value="{{system.lp.value}}" /></th>
-              <th><input type="number" name="system.lp.max" value="{{system.lp.max}}" /></th>
+              <th>{{system.lp.max}}</th>
             </tr>
 
             <tr>
@@ -204,13 +204,13 @@
               <th>{{system.staffResistance}}</th>
             </tr>
             <tr>
-              <th colspan="3">{{localize "fediy.unit.types"}}</th>
+              <th colspan="3">{{localize "fediy.unit.tags"}}</th>
             </tr>
-            {{#each system.types as |checked i|}}
+            {{#each system.tags as |checked i|}}
             <tr>
-              <th colspan="2"><img src="systems/fediy/assets/type{{i}}.png"></th>
+              <th colspan="2"><img src="systems/fediy-compendium/assets/tag{{i}}.png"></th>
               <th>
-                <input type="checkbox" name="system.types.{{i}}" value="true" {{#if checked}}checked{{/if}} />
+                <input type="checkbox" name="system.tags.{{i}}" value="true" {{#if checked}}checked{{/if}} />
               </th>
             </tr>
             {{/each}}
