@@ -60,11 +60,13 @@ export default class CalculatorApp extends HandlebarsApplicationMixin(Applicatio
             };
         });
 
+        console.log(this.stats)
+
         return {
             formData: this.formData,
             stats: this.stats,
             classes,
-            classImage: "systems/fediy-compendium/assets/generics/" + this.formData.color + "/" + this.formData.class + ".png"
+            classImage: "systems/fediy-compendium/assets/generics/" + this.formData.color + "/Generic" + this.stats.id + ".png"
         };
     }
     async _onRender(context, options) {
@@ -107,8 +109,8 @@ export default class CalculatorApp extends HandlebarsApplicationMixin(Applicatio
             "prototypeToken.actorLink": false,
             "prototypeToken.displayName": 30,
             "prototypeToken.disposition": -1,
-            "prototypeToken.texture.src": "systems/fediy-compendium/assets/generics/" + actorData.system.color +  "/" + actorData.system.class + ".png",
-            "img": "systems/fediy-compendium/assets/generics/" + actorData.system.color +  "/" + actorData.system.class + ".png"
+            "prototypeToken.texture.src": "systems/fediy-compendium/assets/generics/" + actorData.system.color +  "/Generic" + this.stats.id + ".png",
+            "img": "systems/fediy-compendium/assets/generics/" + actorData.system.color +  "/Generic" + this.stats.id + ".png"
         })
 
         actor.sheet.render(true);

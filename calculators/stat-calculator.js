@@ -25,6 +25,7 @@ export function calculate(state) {
     const resistance = Math.min(statCap, (cls.system.resistance + Math.floor((resistancegrowth / 100) * state.level) + state.bonus.resistance) + promotionbonus);
 
     return {
+        id: cls.system.spriteid,
         hp: hp,
         strength: strength,
         magic: magic,

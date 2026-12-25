@@ -1,6 +1,7 @@
 {
 	"Archer": {
 		"system": {
+			"spriteid": "000",
 			"hp": 20,
 			"strength": 8,
 			"magic": 1,
@@ -24,6 +25,7 @@
 	}, 
 	"Barbarian": {
 		"system": {
+			"spriteid": "001",
 			"hp": 30,
 			"strength": 10,
 			"magic": 1,
@@ -47,6 +49,7 @@
 	}, 
 	"Cavalier (Axe)": {
 		"system": {
+			"spriteid":"002",
 			"hp": 24,
 			"strength": 9,
 			"magic": 1,
@@ -70,6 +73,7 @@
 	}, 
 	"Cavalier (Lance)": {
 		"system": {
+			"spriteid": "003",
 			"hp": 24,
 			"strength": 8,
 			"magic": 1,
@@ -93,6 +97,7 @@
 	}, 
 	"Cavalier (Sword)": {
 		"system": {
+			"spriteid": "004",
 			"hp": 24,
 			"strength": 7,
 			"magic": 1,
@@ -116,6 +121,7 @@
 	}, 
 	"Cleric": {
 		"system": {
+			"spriteid": "005",
 			"hp": 16,
 			"strength": 1,
 			"magic": 7,
@@ -139,6 +145,7 @@
 	}, 
 	"Devout": {
 		"system": {
+			"spriteid": "006",
 			"hp": 16,
 			"strength": 1,
 			"magic": 7,
@@ -162,6 +169,7 @@
 	}, 
 	"Druid": {
 		"system": {
+			"spriteid": "007",
 			"hp": 20,
 			"strength": 1,
 			"magic": 10,
@@ -185,6 +193,7 @@
 	}, 
 	"Fighter": {
 		"system": {
+			"spriteid": "008",
 			"hp": 24,
 			"strength": 8,
 			"magic": 1,
@@ -208,6 +217,7 @@
 	}, 
 	"Great Knight (Axe)": {
 		"system": {
+			"spriteid": "009",
 			"hp": 28,
 			"strength": 10,
 			"magic": 1,
@@ -231,6 +241,7 @@
 	}, 
 	"Great Knight (Lance)": {
 		"system": {
+			"spriteid": "010",
 			"hp": 26,
 			"strength": 9,
 			"magic": 1,
@@ -254,6 +265,7 @@
 	}, 
 	"Great Knight (Sword)": {
 		"system": {
+			"spriteid": "011",
 			"hp": 24,
 			"strength": 8,
 			"magic": 1,
@@ -277,6 +289,7 @@
 	}, 
 	"Griffon Bandit": {
 		"system": {
+			"spriteid": "012",
 			"hp": 24,
 			"strength": 9,
 			"magic": 1,
@@ -300,6 +313,7 @@
 	}, 
 	"Griffon Knight": {
 		"system": {
+			"spriteid": "013",
 			"hp": 20,
 			"strength": 7,
 			"magic": 1,
@@ -323,6 +337,7 @@
 	}, 
 	"Heavy Bowman": {
 		"system": {
+			"spriteid": "014",
 			"hp": 26,
 			"strength": 9,
 			"magic": 1,
@@ -346,6 +361,7 @@
 	}, 
 	"Hunter": {
 		"system": {
+			"spriteid": "015",
 			"hp": 18,
 			"strength": 8,
 			"magic": 1,
@@ -369,6 +385,7 @@
 	}, 
 	"Knight (Axe)": {
 		"system": {
+			"spriteid": "016",
 			"hp": 30,
 			"strength": 10,
 			"magic": 1,
@@ -392,6 +409,7 @@
 	}, 
 	"Knight (Lance)": {
 		"system": {
+			"spriteid": "017",
 			"hp": 28,
 			"strength": 9,
 			"magic": 1,
@@ -415,6 +433,7 @@
 	}, 
 	"Knight (Sword)": {
 		"system": {
+			"spriteid": "018",
 			"hp": 26,
 			"strength": 8,
 			"magic": 1,
@@ -438,6 +457,7 @@
 	}, 
 	"Mage": {
 		"system": {
+			"spriteid": "019",
 			"hp": 18,
 			"strength": 1,
 			"magic": 7,
@@ -461,6 +481,7 @@
 	}, 
 	"Malig. Knight": {
 		"system": {
+			"spriteid": "020",
 			"hp": 18,
 			"strength": 1,
 			"magic": 7,
@@ -484,6 +505,7 @@
 	}, 
 	"Mercenary": {
 		"system": {
+			"spriteid": "021",
 			"hp": 20,
 			"strength": 7,
 			"magic": 1,
@@ -507,6 +529,7 @@
 	}, 
 	"Militia": {
 		"system": {
+			"spriteid": "022",
 			"hp": 20,
 			"strength": 7,
 			"magic": 2,
@@ -530,6 +553,7 @@
 	}, 
 	"Myrmidon": {
 		"system": {
+			"spriteid": "023",
 			"hp": 18,
 			"strength": 5,
 			"magic": 2,
@@ -553,6 +577,7 @@
 	}, 
 	"Nomad": {
 		"system": {
+			"spriteid": "024",
 			"hp": 20,
 			"strength": 6,
 			"magic": 1,
@@ -576,6 +601,7 @@
 	}, 
 	"Outlaw": {
 		"system": {
+			"spriteid": "025",
 			"hp": 16,
 			"strength": 5,
 			"magic": 4,
@@ -599,6 +625,7 @@
 	}, 
 	"Phantom": {
 		"system": {
+			"spriteid": "026",
 			"hp": 16,
 			"strength": 1,
 			"magic": 5,
@@ -622,6 +649,7 @@
 	}, 
 	"Pegasus Duelist": {
 		"system": {
+			"spriteid": "027",
 			"hp": 18,
 			"strength": 6,
 			"magic": 2,
@@ -645,6 +673,7 @@
 	}, 
 	"Pegasus Knight": {
 		"system": {
+			"spriteid": "028",
 			"hp": 20,
 			"strength": 7,
 			"magic": 2,
@@ -668,6 +697,7 @@
 	}, 
 	"Prodigy": {
 		"system": {
+			"spriteid": "029",
 			"hp": 18,
 			"strength": 3,
 			"magic": 9,
@@ -691,6 +721,7 @@
 	}, 
 	"Rogue": {
 		"system": {
+			"spriteid": "030",
 			"hp": 18,
 			"strength": 5,
 			"magic": 1,
@@ -714,6 +745,7 @@
 	}, 
 	"Scholar": {
 		"system": {
+			"spriteid": "031",
 			"hp": 16,
 			"strength": 1,
 			"magic": 7,
@@ -737,6 +769,7 @@
 	}, 
 	"Seraph Knight": {
 		"system": {
+			"spriteid": "032",
 			"hp": 14,
 			"strength": 1,
 			"magic": 6,
@@ -760,6 +793,7 @@
 	}, 
 	"Shaman": {
 		"system": {
+			"spriteid": "033",
 			"hp": 22,
 			"strength": 1,
 			"magic": 7,
@@ -783,6 +817,7 @@
 	}, 
 	"Soldier": {
 		"system": {
+			"spriteid": "034",
 			"hp": 22,
 			"strength": 7,
 			"magic": 1,
@@ -806,6 +841,7 @@
 	}, 
 	"Strategist": {
 		"system": {
+			"spriteid": "035",
 			"hp": 18,
 			"strength": 1,
 			"magic": 6,
@@ -829,6 +865,7 @@
 	}, 
 	"Templar": {
 		"system": {
+			"spriteid": "036",
 			"hp": 22,
 			"strength": 3,
 			"magic": 10,
@@ -852,6 +889,7 @@
 	}, 
 	"Thug": {
 		"system": {
+			"spriteid": "037",
 			"hp": 28,
 			"strength": 7,
 			"magic": 1,
@@ -875,6 +913,7 @@
 	}, 
 	"Trickster": {
 		"system": {
+			"spriteid": "038",
 			"hp": 18,
 			"strength": 4,
 			"magic": 4,
@@ -898,6 +937,7 @@
 	}, 
 	"Troubadour": {
 		"system": {
+			"spriteid": "039",
 			"hp": 16,
 			"strength": 1,
 			"magic": 6,
@@ -921,6 +961,7 @@
 	}, 
 	"War Cleric": {
 		"system": {
+			"spriteid": "040",
 			"hp": 20,
 			"strength": 4,
 			"magic": 7,
@@ -944,6 +985,7 @@
 	}, 
 	"Wyvern Brute": {
 		"system": {
+			"spriteid": "041",
 			"hp": 24,
 			"strength": 9,
 			"magic": 1,
@@ -967,6 +1009,7 @@
 	}, 
 	"Wyvern Knight": {
 		"system": {
+			"spriteid": "042",
 			"hp": 22,
 			"strength": 7,
 			"magic": 1,
@@ -990,6 +1033,7 @@
 	}, 
 	"Wyvern Warden": {
 		"system": {
+			"spriteid": "043",
 			"hp": 28,
 			"strength": 8,
 			"magic": 1,
@@ -1013,6 +1057,7 @@
 	}, 
 	"Cat": {
 		"system": {
+			"spriteid": "044",
 			"hp": 18,
 			"strength": 7,
 			"magic": 1,
@@ -1036,6 +1081,7 @@
 	}, 
 	"Wolf": {
 		"system": {
+			"spriteid": "045",
 			"hp": 24,
 			"strength": 8,
 			"magic": 1,
@@ -1059,6 +1105,7 @@
 	}, 
 	"Tiger": {
 		"system": {
+			"spriteid": "046",
 			"hp": 28,
 			"strength": 9,
 			"magic": 1,
@@ -1082,6 +1129,7 @@
 	}, 
 	"Rabbit": {
 		"system": {
+			"spriteid": "047",
 			"hp": 18,
 			"strength": 6,
 			"magic": 1,
@@ -1105,6 +1153,7 @@
 	}, 
 	"Fox": {
 		"system": {
+			"spriteid": "048",
 			"hp": 18,
 			"strength": 2,
 			"magic": 7,
@@ -1128,6 +1177,7 @@
 	}, 
 	"Horse": {
 		"system": {
+			"spriteid": "049",
 			"hp": 26,
 			"strength": 9,
 			"magic": 1,
@@ -1151,6 +1201,7 @@
 	}, 
 	"Rhino": {
 		"system": {
+			"spriteid": "050",
 			"hp": 30,
 			"strength": 10,
 			"magic": 1,
@@ -1174,6 +1225,7 @@
 	}, 
 	"Raven": {
 		"system": {
+			"spriteid": "051",
 			"hp": 18,
 			"strength": 6,
 			"magic": 1,
@@ -1197,6 +1249,7 @@
 	}, 
 	"Hawk": {
 		"system": {
+			"spriteid": "052",
 			"hp": 26,
 			"strength": 8,
 			"magic": 1,
@@ -1220,6 +1273,7 @@
 	}, 
 	"Condor": {
 		"system": {
+			"spriteid": "053",
 			"hp": 28,
 			"strength": 9,
 			"magic": 1,
@@ -1243,6 +1297,7 @@
 	}, 
 	"Phoenix": {
 		"system": {
+			"spriteid": "054",
 			"hp": 18,
 			"strength": 2,
 			"magic": 6,
@@ -1266,6 +1321,7 @@
 	}, 
 	"Blood Dragon": {
 		"system": {
+			"spriteid": "055",
 			"hp": 24,
 			"strength": 7,
 			"magic": 4,
@@ -1289,6 +1345,7 @@
 	}, 
 	"Mage Dragon": {
 		"system": {
+			"spriteid": "056",
 			"hp": 22,
 			"strength": 1,
 			"magic": 10,
@@ -1312,6 +1369,7 @@
 	}, 
 	"Serpentine Dragon": {
 		"system": {
+			"spriteid": "057",
 			"hp": 20,
 			"strength": 5,
 			"magic": 5,
@@ -1335,6 +1393,7 @@
 	}, 
 	"Earth Dragon": {
 		"system": {
+			"spriteid": "058",
 			"hp": 30,
 			"strength": 10,
 			"magic": 4,
@@ -1358,6 +1417,7 @@
 	}, 
 	"Divine Dragon": {
 		"system": {
+			"spriteid": "059",
 			"hp": 16,
 			"strength": 1,
 			"magic": 8,
@@ -1381,6 +1441,7 @@
 	}, 
 	"Dark Dragon": {
 		"system": {
+			"spriteid": "060",
 			"hp": 28,
 			"strength": 8,
 			"magic": 8,
@@ -1404,6 +1465,7 @@
 	}, 
 	"Revenant": {
 		"system": {
+			"spriteid": "061",
 			"hp": 30,
 			"strength": 10,
 			"magic": 3,
@@ -1427,6 +1489,7 @@
 	}, 
 	"Ghoul": {
 		"system": {
+			"spriteid": "062",
 			"hp": 26,
 			"strength": 8,
 			"magic": 3,
@@ -1450,6 +1513,7 @@
 	}, 
 	"Bonewalker": {
 		"system": {
+			"spriteid": "063",
 			"hp": 22,
 			"strength": 9,
 			"magic": 3,
@@ -1473,6 +1537,7 @@
 	}, 
 	"Chimera": {
 		"system": {
+			"spriteid": "064",
 			"hp": 20,
 			"strength": 6,
 			"magic": 6,
@@ -1496,6 +1561,7 @@
 	}, 
 	"Necrodragon": {
 		"system": {
+			"spriteid": "065",
 			"hp": 26,
 			"strength": 7,
 			"magic": 7,
@@ -1519,6 +1585,7 @@
 	}, 
 	"Lich": {
 		"system": {
+			"spriteid": "066",
 			"hp": 24,
 			"strength": 1,
 			"magic": 9,
@@ -1542,6 +1609,7 @@
 	}, 
 	"Lost Soul": {
 		"system": {
+			"spriteid": "067",
 			"hp": 20,
 			"strength": 1,
 			"magic": 8,
@@ -1565,6 +1633,7 @@
 	}, 
 	"Banshee": {
 		"system": {
+			"spriteid": "068",
 			"hp": 24,
 			"strength": 1,
 			"magic": 10,
@@ -1588,6 +1657,7 @@
 	}, 
 	"Bael": {
 		"system": {
+			"spriteid": "069",
 			"hp": 28,
 			"strength": 9,
 			"magic": 1,
@@ -1611,6 +1681,7 @@
 	}, 
 	"Hellhound": {
 		"system": {
+			"spriteid": "070",
 			"hp": 26,
 			"strength": 7,
 			"magic": 3,
@@ -1634,6 +1705,7 @@
 	}, 
 	"Cockatrice": {
 		"system": {
+			"spriteid": "071",
 			"hp": 20,
 			"strength": 7,
 			"magic": 7,
@@ -1657,6 +1729,7 @@
 	}, 
 	"Gorgon": {
 		"system": {
+			"spriteid": "072",
 			"hp": 26,
 			"strength": 1,
 			"magic": 10,
@@ -1680,6 +1753,7 @@
 	}, 
 	"Mogall": {
 		"system": {
+			"spriteid": "073",
 			"hp": 22,
 			"strength": 2,
 			"magic": 8,
@@ -1703,6 +1777,7 @@
 	}, 
 	"Fallen One": {
 		"system": {
+			"spriteid": "074",
 			"hp": 24,
 			"strength": 3,
 			"magic": 8,
@@ -1726,6 +1801,7 @@
 	}, 
 	"Golem": {
 		"system": {
+			"spriteid": "075",
 			"hp": 30,
 			"strength": 10,
 			"magic": 7,
@@ -1749,6 +1825,7 @@
 	}, 
 	"Gargoyle": {
 		"system": {
+			"spriteid": "076",
 			"hp": 24,
 			"strength": 7,
 			"magic": 4,
@@ -1772,6 +1849,7 @@
 	}, 
 	"Automaton (Humanoid)": {
 		"system": {
+			"spriteid": "077",
 			"hp": 26,
 			"strength": 7,
 			"magic": 7,
@@ -1795,6 +1873,7 @@
 	}, 
 	"Automaton (Knight)": {
 		"system": {
+			"spriteid": "078",
 			"hp": 26,
 			"strength": 7,
 			"magic": 6,
