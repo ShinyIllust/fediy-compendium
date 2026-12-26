@@ -91,7 +91,7 @@ export default class GeneralItem extends Item {
       return { hitRoll: hitRoll.total, critRoll: critRoll.total, hit: hitResult, crit: critResult };
     } else if (this.type == "staff") {
 
-      const expGain = Math.floor(this.system.exp / (1 + actor.system.promoted));
+      const expGain = Math.floor(this.system.exp / (1 + (actor.system.level > 40 ? 2 : actor.system.level > 20 ? 2 : 1)));
 
       Hooks.off("renderChatMessage", window.staffHook);
 
