@@ -97,7 +97,27 @@ export default class FEDIYUnitSheet extends api.HandlebarsApplicationMixin(sheet
         const itemElement = event.currentTarget.closest("[data-item-id]");
         const itemId = itemElement?.dataset.itemId;
 
+        const item = this.actor.items.get(itemId);
         if (!itemId) return;
+
+        const confirmed = await foundry.applications.api.DialogV2.confirm({
+            window: {
+                title: "Delete Item"
+            },
+            content: `
+            <p>Are you sure you want to delete <strong>${item.name}</strong>?</p>
+        `,
+            yes: {
+                label: "Delete",
+                icon: "fa-solid fa-trash"
+            },
+            no: {
+                label: "Cancel",
+                icon: "fa-solid fa-xmark"
+            }
+        });
+
+        if (!confirmed) return;
 
         await this.actor.deleteEmbeddedDocuments("Item", [itemId]);
     }

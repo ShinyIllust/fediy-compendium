@@ -11,11 +11,11 @@ export default class GeneralItem extends Item {
 
       const target = targetToken.actor;
 
-      const combatBonus = await this._askCombatBonus();
-      if (combatBonus === false) return;
+      const mods = await this._askCombatBonus();
+      if (mods === false) return;
 
-      const hit = (actor.system.skill) * 3 + (this.system.hit) + (combatBonus * 10);
-      const crit = (actor.system.skill) + (this.system.crit);
+      const hit = (actor.system.skill) * 3 + (this.system.hit) + (mods[0] * 10);
+      const crit = (actor.system.skill) + (this.system.crit) + mods[1];
       const critMod = (this.system.critmod);
 
       let effectiveMultiplier = 1;
@@ -32,7 +32,7 @@ export default class GeneralItem extends Item {
         effectiveMultiplier = this.system.effective[7];
       }
 
-      const power = this.system.stat === 0 ? (Math.ceil(target.system.hp.value / 2)) : ((this.system.stat > 0 ? (Math.floor(actor.system.strength / this.system.stat)) : (Math.ceil(actor.system.magic / this.system.stat) * -1)) + (this.system.might * effectiveMultiplier) + combatBonus);
+      const power = this.system.stat === 0 ? (Math.ceil(target.system.hp.value / 2)) : ((this.system.stat > 0 ? (Math.floor(actor.system.strength / this.system.stat)) : (Math.ceil(actor.system.magic / this.system.stat) * -1)) + (this.system.might * effectiveMultiplier) + mods[0]);
       const protection = (this.system.damage === 2 ? 0 : (this.system.damage === 1 ? target.system.resistance : target.system.defense));
 
       const evasion = target.system.evasion;
@@ -44,7 +44,7 @@ export default class GeneralItem extends Item {
       const damage = (Math.max(power - protection, 0));
       const damageCrit = ((damage * critMod));
 
-      const confirmed = await this._confirmAttack(actor, target, this, hitChance, critChance, damage, combatBonus, critMod);
+      const confirmed = await this._confirmAttack(actor, target, this, hitChance, critChance, damage, mods[0], critMod);
       if (!confirmed) return;
 
       let hitRoll = await new Roll(`1d100`).evaluate();
@@ -54,9 +54,10 @@ export default class GeneralItem extends Item {
       const critResult = critRoll.total + crit >= critAvoid;
 
       const chatContent = `
-    <p>${actor.name} attacks ${target.name} with ${this.name}. (${combatBonus} CB)</p>
+    <p>${actor.name} attacks ${target.name} with ${this.name}. (${mods[0]} CB)</p>
     <p>Hit Roll: <b>${hitRoll.total}</b> + ${hit} ${hitResult ? "<b>(HIT)</b> " + damage + " damage!" : "(Miss, <b>" + (evasion - hit) + "</b> needed)"}</p>
     <p>Crit Roll: <b>${critRoll.total}</b> + ${crit} ${critResult ? "<b>(CRIT!)</b> " + damageCrit + " damage!" : "(No Crit, <b>" + (critAvoid - crit) + "</b> needed)"} </p>
+    <p>${actor.name}'s Speed: <b>${actor.system.speed}</b> | ${target.name}'s Speed: <b>${target.system.speed}</b></p>
     <button class="damage-apply confirm-button"
               data-target="${targetToken.document.id}"
               data-damage="${hitResult ? (critResult ? damageCrit : damage) : 0}"
@@ -64,6 +65,21 @@ export default class GeneralItem extends Item {
       Confirm
     </button>
   `;
+
+  // <button class="follow-up confirm-button"
+  //             data-actor="${actor.name}"
+  //             data-target="${targetToken.document.id}"
+  //             data-damage="${damage}"
+  //             data-damagecrit="${damageCrit}"
+  //             data-hit="${hit}"
+  //             data-crit="${crit}"
+  //             data-evasion="${evasion}"
+  //             data-critavoid="${critAvoid}"
+  //             data-combatbonus="${mods[0]}"
+  //             data-weapon="${this.name}"
+  //   >
+  //     Follow-Up
+  //   </button>
 
       Hooks.off("renderChatMessage", window.staffHook);
 
@@ -81,6 +97,18 @@ export default class GeneralItem extends Item {
 
           btn.disabled = true;
         });
+
+        html.find(".follow-up").click(async (ev) => {
+
+          const btn = ev.currentTarget;
+
+          const targetToken = canvas.tokens.get(btn.dataset.target);
+          if (!targetToken) return;
+
+          await this.followUp(targetToken, btn.dataset);
+
+          btn.disabled = true;
+        })
       });
 
       ChatMessage.create({
@@ -142,7 +170,7 @@ export default class GeneralItem extends Item {
 
         chatContent = `
           <p>${actor.name} used their ${this.name}!</p>
-          ${this.system.rng.min == this.system.rng.max ? "<p>" + this.system.rng.min + " range.</p>" : "<p>" + this.system.rng.min + "~" + this.system.rng.max + " range.</p>"}
+          ${this.system.rng.max == null ? "<p>" + this.system.rng.min + " range.</p>" : "<p>" + this.system.rng.min + "~" + this.system.rng.max + " range.</p>"}
           <p>${actor.name} spends ${this.system.cost} HP and gains ${this.system.exp} Exp!</p>
           <p>${this.system.effect}</p>
           <button class="staff-apply"
@@ -213,7 +241,7 @@ export default class GeneralItem extends Item {
           if (targetTerrain) {
             chatContent = `
           <p>${actor.name} used their ${this.name}!</p>
-          ${this.system.rng.min == this.system.rng.max ? "<p>" + this.system.rng.min + " range.</p>" : "<p>" + this.system.rng.min + "~" + this.system.rng.max + " range.</p>"}
+          ${this.system.rng.max == null ? "<p>" + this.system.rng.min + " range.</p>" : "<p>" + this.system.rng.min + "~" + this.system.rng.max + " range.</p>"}
           <p>${actor.name} spends ${this.system.cost} HP and gains ${this.system.exp} Exp!</p>
           <p>${this.system.effect2}</p>
           <button class="staff-apply"
@@ -312,19 +340,19 @@ export default class GeneralItem extends Item {
           const target = targetToken.actor;
           const damage = Math.max(this.system.baseheal + (Math.floor(actor.system.magic * this.system.magratio)) - target.system.resistance, 0);
 
-          const combatBonus = this.system.hit == 200 ? 0 : await this._askCombatBonus();
-          if (combatBonus === false) return;
+          const mods = this.system.hit == 200 ? 0 : await this._askCombatBonus();
+          if (mods === false) return;
 
-          const hit = this.system.case == "specialhit" ? (actor.system.magic * 3) : (actor.system.skill + actor.system.magic) + (this.system.hit) + (combatBonus * 10);
+          const hit = this.system.case == "specialhit" ? (actor.system.magic * 3) : (actor.system.skill + actor.system.magic) + (this.system.hit) + (mods[0] * 10);
           const hitChance = this.system.case == "specialhit" ? Math.round(((101 - ((actor.system.magic * 3) - target.system.speed)) / 100) * 100) : this._calculateStaffHitChance(hit, target.system.staffResistance);
-          const confirmed = await this._confirmStaffAttack(actor, target, this, hitChance, damage, combatBonus);
+          const confirmed = await this._confirmStaffAttack(actor, target, this, hitChance, damage, mods[0]);
           if (!confirmed) return;
 
           let hitRoll = await new Roll(`1d100`).evaluate();
           const hitResult = hitRoll.total + hit >= (100 + target.system.staffResistance) || hitRoll.total > 100;
 
           chatContent = hitResult ? `
-            <p>${actor.name} used their ${this.name} on ${target.name}! ${damage !== 0 ? ("(" + damage + " damage.)") : ""}. (${combatBonus} CB)</p>
+            <p>${actor.name} used their ${this.name} on ${target.name}! ${damage !== 0 ? ("(" + damage + " damage.)") : ""}. (${mods[0]} CB)</p>
             <p>${actor.name} spends ${this.system.cost} HP and gains ${expGain} Exp!</p>
             <p>Hit Roll: <b>${hitRoll.total}</b> + ${hit} ${hitResult ? "<b>(HIT)</b> " : "(Miss, <b>" + ((100 + target.system.staffResistance) - hit) + "</b> needed)"}</p>
             <p>${this.system.effect}</p>
@@ -505,16 +533,7 @@ export default class GeneralItem extends Item {
       ui.notifications.warn("Invalid target.");
       return
     };
-    if (targetToken.document.disposition === this.actor.prototypeToken.disposition) {
-      ui.notifications.warn("Target is not hostile to you.");
-      return targetToken;
-    };
 
-    const distance = canvas.grid.measurePath([attackerToken.center, targetToken.center]);
-
-    if (distance < minRange || distance > maxRange) {
-      ui.notifications.warn("Target is out of range.");
-    };
     return targetToken;
   };
 
@@ -561,16 +580,6 @@ export default class GeneralItem extends Item {
       return
     };
 
-    if (targetToken.document.disposition !== this.actor.prototypeToken.disposition || targetToken.document.disposition === 0) {
-      ui.notifications.warn("Target is not friendly to you.");
-      return targetToken;
-    };
-
-    const distance = canvas.grid.measurePath([attackerToken.center, targetToken.center]);
-
-    if (distance < minRange || distance > maxRange) {
-      ui.notifications.warn("Target is out of range.");
-    };
     return targetToken;
   };
 
@@ -649,6 +658,7 @@ export default class GeneralItem extends Item {
                 <p>Target: <b>${target.name}</b> with <b>${weapon.name}</b> (${combatBonus} CB)</p>
                 <p>Chance to Hit: <b>${hitChance}%</b> for <b>${damage}</b> damage.</p>
                 <p>Chance to Crit: <b>${critChance}%</b> for <b>${damage * critMod}</b> damage.</p>
+                <p>${actor.name}'s Speed: <b>${actor.system.speed}</b> | ${target.name}'s Speed: <b>${target.system.speed}</b></p>
                 `,
       })
 
@@ -658,6 +668,7 @@ export default class GeneralItem extends Item {
         <p>Target: <b>${target.name}</b> (${combatBonus} CB)</p>
         <p>Chance to Hit: <b>${hitChance}%</b> for <b>${damage}</b> damage.</p>
         <p>Chance to Crit: <b>${critChance}%</b> for <b>${damage * critMod}</b> damage.</p>
+        <p>${actor.name}'s Speed: <b>${actor.system.speed}</b> | ${target.name}'s Speed: <b>${target.system.speed}</b></p>
       `,
         buttons: {
           attack: {
@@ -718,6 +729,9 @@ export default class GeneralItem extends Item {
           <div class="form-group">
             <label>Combat Bonus:</label>
             <input id="bonus" name="bonus" type="number" value="0"/>
+            <br/>
+            <label>Crit Mod:</label>
+            <input id="critmod" name="critmod" type="number" value="0"/>
           </div>
         </form>
       `,
@@ -725,8 +739,10 @@ export default class GeneralItem extends Item {
           ok: {
             label: "OK",
             callback: html => {
-              const value = parseInt(html.find("#bonus").val(), 10) || 0;
-              resolve(value);
+              const combatbonus = parseInt(html.find("#bonus").val(), 10) || 0;
+              const critbonus = parseInt(html.find("#critmod").val(), 10) || 0;
+              const mods = [combatbonus, critbonus];
+              resolve(mods);
             }
           },
           cancel: {
@@ -736,6 +752,52 @@ export default class GeneralItem extends Item {
         },
         default: "ok"
       }).render(true);
+    });
+  }
+
+  async followUp(targetToken, data) {
+
+    const target = targetToken?.actor;
+
+
+    let hitRoll = await new Roll(`1d100`).evaluate();
+    let critRoll = await new Roll(`1d100`).evaluate();
+
+    const hitResult = hitRoll.total + parseInt(data.hit) >= parseInt(data.evasion);
+    const critResult = critRoll.total + parseInt(data.crit) >= parseInt(data.critavoid);
+
+    const chatContent = `
+    <p>${data.actor} attacks ${target.name} with ${data.weapon}. (${data.combatbonus} CB)</p>
+    <p>Hit Roll: <b>${hitRoll.total}</b> + ${data.hit} ${hitResult ? "<b>(HIT)</b> " + data.damage + " damage!" : "(Miss, <b>" + (data.evasion - data.hit) + "</b> needed)"}</p>
+    <p>Crit Roll: <b>${critRoll.total}</b> + ${data.crit} ${critResult ? "<b>(CRIT!)</b> " + data.damagecrit + " damage!" : "(No Crit, <b>" + (data.critavoid - data.crit) + "</b> needed)"} </p>
+    <button class="damage-apply confirm-button"
+              data-target="${targetToken.document.id}"
+              data-damage="${hitResult ? (critResult ? data.damageCrit : data.damage) : 0}"
+            >
+      Confirm
+    </button>
+  `;
+
+    Hooks.off("renderChatMessage", window.staffHook);
+
+    window.damageHook = Hooks.on("renderChatMessage", (message, html) => {
+
+      html.find(".damage-apply").click(async (ev) => {
+
+        const btn = ev.currentTarget;
+
+        const targetToken = canvas.tokens.get(btn.dataset.target);
+        const target = targetToken?.actor;
+        if (!target) return;
+
+        await this.applyDamage(target, btn.dataset);
+
+        btn.disabled = true;
+      });
+    });
+
+    ChatMessage.create({
+      content: chatContent
     });
   }
 

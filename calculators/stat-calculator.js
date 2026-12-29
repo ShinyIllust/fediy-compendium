@@ -2,9 +2,14 @@ export function calculate(state) {
 
     const hpCap = state.level > 40 ? 90 : state.level > 20 ? 70 : 50;
     const statCap = state.level > 40 ? 40 : state.level > 20 ? 30 : 20;
-    const promotionbonus = state.level > 40 ? 4 : state.level > 20 ? 2 : 0;
 
     const cls = CONFIG.fediy.classes[state.class];
+    
+    let promotionbonus = state.level > 40 ? 4 : state.level > 20 ? 2 : 0;
+    
+    if(cls.system.spriteid > 43){
+        promotionbonus = state.level > 40 ? 2 : 0;
+    }
 
     const hpgrowth = 20 + (cls.system.hp * 2.5);
     const strengthgrowth = 10 + (cls.system.strength * 5);

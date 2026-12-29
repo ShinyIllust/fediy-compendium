@@ -99,22 +99,23 @@ export default class CalculatorApp extends HandlebarsApplicationMixin(Applicatio
     }
 
     async #onExport() {
+    const actorData = exportResult(this.formData);
+    const actor = await Actor.create(actorData);
 
-        const actorData = exportResult(this.formData);
-        console.log(actorData)
+    const imgPath = `systems/fediy-compendium/assets/generics/${actorData.system.color}/Generic${this.stats.id}.png`;
 
-        const actor = await Actor.create(actorData);
+    await actor.update({
+        "img": imgPath,
+        "flags.fediy-compendium.customDisposition": "enemy",
+        "prototypeToken.actorLink": false,
+        "prototypeToken.displayName": 30,
+        "prototypeToken.disposition": -1,
+        "prototypeToken.texture.src": imgPath,
+        "prototypeToken.flags.fediy-compendium.customDisposition": "enemy"
+    });
 
-        await actor.update({
-            "prototypeToken.actorLink": false,
-            "prototypeToken.displayName": 30,
-            "prototypeToken.disposition": -1,
-            "prototypeToken.texture.src": "systems/fediy-compendium/assets/generics/" + actorData.system.color +  "/Generic" + this.stats.id + ".png",
-            "img": "systems/fediy-compendium/assets/generics/" + actorData.system.color +  "/Generic" + this.stats.id + ".png"
-        })
+    actor.sheet.render(true);
+    this.close();
+}
 
-        actor.sheet.render(true);
-
-        this.close();
-    }
 }

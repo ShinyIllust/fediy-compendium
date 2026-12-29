@@ -33,6 +33,13 @@
             "path": "packs/items/abilities.db",
             "type": "Item",
             "system": "fediy"
+        },
+        {
+            "name": "fediy-notes",
+            "label": "FE DIY Notes",
+            "path": "packs/items/notes.db",
+            "type": "JournalEntry",
+            "system": "fediy"
         }
     ],
     "languages": [
