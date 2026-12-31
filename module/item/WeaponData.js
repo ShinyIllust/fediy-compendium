@@ -11,7 +11,7 @@ export default class WeaponData extends foundry.abstract.TypeDataModel {
             might: new NumberField({ required: true, initial: 0 }),
             hit: new NumberField({ required: true, initial: 0 }),
             crit: new NumberField({ required: true, initial: 0 }),
-            critmod: new NumberField({ required: true, initial: 1}),
+            critmod: new NumberField({ required: true, initial: 2}),
             rng: new SchemaField({
                 value: new NumberField({ required: true, integer: true, min: 1, initial: 1 }),
                 min: new NumberField({ required: true, integer: true, min: 1, max: 10, initial: 1 }),

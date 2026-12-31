@@ -1,3 +1,5 @@
+import { getCustomDisposition } from "../../fediy.js";
+
 export default class GeneralItem extends Item {
 
   async use(tokenId) {
@@ -64,52 +66,21 @@ export default class GeneralItem extends Item {
             >
       Confirm
     </button>
+    <button class="follow-up confirm-button"
+              data-actor="${actor.name}"
+              data-target="${targetToken.document.id}"
+              data-damage="${damage}"
+              data-damagecrit="${damageCrit}"
+              data-hit="${hit}"
+              data-crit="${crit}"
+              data-evasion="${evasion}"
+              data-critavoid="${critAvoid}"
+              data-combatbonus="${mods[0]}"
+              data-weapon="${this.name}"
+    >
+      Follow-Up
+    </button>
   `;
-
-  // <button class="follow-up confirm-button"
-  //             data-actor="${actor.name}"
-  //             data-target="${targetToken.document.id}"
-  //             data-damage="${damage}"
-  //             data-damagecrit="${damageCrit}"
-  //             data-hit="${hit}"
-  //             data-crit="${crit}"
-  //             data-evasion="${evasion}"
-  //             data-critavoid="${critAvoid}"
-  //             data-combatbonus="${mods[0]}"
-  //             data-weapon="${this.name}"
-  //   >
-  //     Follow-Up
-  //   </button>
-
-      Hooks.off("renderChatMessage", window.staffHook);
-
-      window.damageHook = Hooks.on("renderChatMessage", (message, html) => {
-
-        html.find(".damage-apply").click(async (ev) => {
-
-          const btn = ev.currentTarget;
-
-          const targetToken = canvas.tokens.get(btn.dataset.target);
-          const target = targetToken?.actor;
-          if (!target) return;
-
-          await this.applyDamage(target, btn.dataset);
-
-          btn.disabled = true;
-        });
-
-        html.find(".follow-up").click(async (ev) => {
-
-          const btn = ev.currentTarget;
-
-          const targetToken = canvas.tokens.get(btn.dataset.target);
-          if (!targetToken) return;
-
-          await this.followUp(targetToken, btn.dataset);
-
-          btn.disabled = true;
-        })
-      });
 
       ChatMessage.create({
         speaker: ChatMessage.getSpeaker({ actor }),
@@ -121,44 +92,6 @@ export default class GeneralItem extends Item {
 
       const expGain = Math.floor(this.system.exp / (1 + (actor.system.level > 40 ? 2 : actor.system.level > 20 ? 2 : 1)));
 
-      Hooks.off("renderChatMessage", window.staffHook);
-
-      window.staffHook = Hooks.on("renderChatMessage", (message, html) => {
-
-        html.find(".staff-apply").click(async (ev) => {
-
-          const btn = ev.currentTarget;
-
-          const targetId = btn.dataset.target
-
-          const targetToken = canvas.tokens.placeables.find(t => t.id === targetId);
-          const target = targetToken?.actor;
-
-          await this.applyStaff(actor, target, btn.dataset);
-
-          btn.disabled = true;
-        });
-
-        html.find(".staff-multiapply").click(async (ev) => {
-
-          const btn = ev.currentTarget;
-
-          const targets = btn.dataset.targets
-            ? JSON.parse(btn.dataset.targets)
-            : [];
-
-          let targetTokens = [];
-
-          targets.forEach(target => {
-            const targetToken = canvas.tokens.get(target);
-            targetTokens.push(targetToken);
-          })
-
-          await this.applyMultiStaff(actor, targetTokens, btn.dataset);
-
-          btn.disabled = true;
-        });
-      });
       let chatContent = ``;
 
       if (this.system.cost >= actor.system.hp.value) {
@@ -166,7 +99,7 @@ export default class GeneralItem extends Item {
         return;
       }
 
-      if (this.system.hittype === 0) {
+      if (this.system.hittype == 0) {
 
         chatContent = `
           <p>${actor.name} used their ${this.name}!</p>
@@ -181,7 +114,7 @@ export default class GeneralItem extends Item {
       Confirm
     </button>
         `
-      } else if (this.system.hittype === 1) {
+      } else if (this.system.hit == 0) {
 
         if (this.system.target == "All Allies") {
 
@@ -224,7 +157,7 @@ export default class GeneralItem extends Item {
             <button class="staff-apply"
               data-actor="${token.id}"
               data-target="${targetToken.document.id}"
-              data-hpcost="${this.system.case == "self" ? healing * -1 : this.system.cost}"
+              data-hpcost="${this.system.case == "self" ? Math.min((actor.system.hp.max - actor.system.hp.value), healing) * -1 : this.system.cost}"
               data-expgain="${expGain}"
               data-healing="${healing}"
             >
@@ -234,16 +167,16 @@ export default class GeneralItem extends Item {
         }
 
 
-      } else if (this.system.hittype === 2) {
+      } else if (this.system.hit > 0) {
 
-        if (this.system.case === "ortile") {
+        if (this.system.case == "ortile") {
           const targetTerrain = await this._askTarget()
           if (targetTerrain) {
             chatContent = `
           <p>${actor.name} used their ${this.name}!</p>
           ${this.system.rng.max == null ? "<p>" + this.system.rng.min + " range.</p>" : "<p>" + this.system.rng.min + "~" + this.system.rng.max + " range.</p>"}
           <p>${actor.name} spends ${this.system.cost} HP and gains ${this.system.exp} Exp!</p>
-          <p>${this.system.effect2}</p>
+          <p>${this.system.effect}</p>
           <button class="staff-apply"
               data-actor="${token.id}"
               data-hpcost="${this.system.cost}"
@@ -260,26 +193,26 @@ export default class GeneralItem extends Item {
           }
         }
 
-        if (this.system.case === "orally") {
+        if (this.system.case == "orally") {
           const targetToken = await this._selectAnyTarget();
           if (!targetToken) return;
 
           const target = targetToken.actor;
 
-          const combatBonus = target.prototypeToken.disposition === this.actor.prototypeToken.disposition ? 0 : this.system.hit == 200 ? 0 : await this._askCombatBonus();
+          const combatBonus = getCustomDisposition(target).key === getCustomDisposition(actor).key ? 0 : this.system.hit == 200 ? 0 : await this._askCombatBonus();
           if (combatBonus === false) return;
           const damage = 0;
 
-          const hit = (actor.system.skill + actor.system.magic) + (this.system.hit) + (combatBonus * 10);
-          const hitChance = this.system.hit == 200 ? 100 : target.prototypeToken.disposition === this.actor.prototypeToken.disposition ? 100 : this._calculateStaffHitChance(hit, target.system.staffResistance);
-          const confirmed = await this._confirmStaffAttack(actor, target, this, hitChance, damage, combatBonus);
+          const hit = (actor.system.skill + actor.system.magic) + (this.system.hit) + (combatBonus[0] * 10);
+          const hitChance = this.system.hit == 200 ? 100 : getCustomDisposition(target).key == getCustomDisposition(actor).key ? 100 : this._calculateStaffHitChance(hit, target.system.staffResistance);
+          const confirmed = await this._confirmStaffAttack(actor, target, this, hitChance, damage, combatBonus[0]);
           if (!confirmed) return;
 
           let hitRoll = await new Roll(`1d100`).evaluate();
           const hitResult = hitRoll.total + hit >= (100 + target.system.staffResistance);
 
           chatContent = hitResult ? `
-            <p>${actor.name} used their ${this.name} on ${target.name}! (${combatBonus} CB)</p>
+            <p>${actor.name} used their ${this.name} on ${target.name}! (${combatBonus[0]} CB)</p>
             <p>${actor.name} spends ${this.system.cost} HP and gains ${expGain} Exp!</p>
             <p>Hit Roll: <b>${hitRoll.total}</b> + ${hit} ${hitResult ? "<b>(HIT)</b> " : "(Miss, <b>" + ((100 + target.system.staffResistance) - hit) + "</b> needed)"}</p>
             <p>${this.system.effect}</p>
@@ -288,9 +221,10 @@ export default class GeneralItem extends Item {
               data-target="${targetToken.document.id}"
               data-hpcost="${this.system.cost}"
               data-expgain="${expGain}"
-              data-healing=${healing}
+              data-healing=${damage}
             >
       Confirm
+      </button>
   ` : `
             <p>${actor.name} used their ${this.name} on ${target.name}!</p>
             <p>${actor.name} spends ${this.system.cost} HP</p>
@@ -299,7 +233,7 @@ export default class GeneralItem extends Item {
               data-actor="${token.id}"
               data-target="${targetToken.document.id}"
               data-hpcost="${this.system.cost}"
-              data-expgain="${1}"
+              data-expgain="${0}"
               data-healing="${0}"
             >
       Confirm
@@ -326,6 +260,7 @@ export default class GeneralItem extends Item {
             <p>${this.system.effect}</p>
             <button class="staff-multiapply"
               data-actor="${token.id}"
+              data-targets="${targets}"
               data-hpcost="${this.system.cost}"
               data-expgain="${expGain}"
             >
@@ -776,47 +711,33 @@ export default class GeneralItem extends Item {
             >
       Confirm
     </button>
+    <button class="follow-up confirm-button"
+              data-actor="${data.actor}"
+              data-target="${targetToken.document.id}"
+              data-damage="${data.damage}"
+              data-damagecrit="${data.damagecrit}"
+              data-hit="${data.hit}"
+              data-crit="${data.crit}"
+              data-evasion="${data.evasion}"
+              data-critavoid="${data.critavoid}"
+              data-combatbonus="${data.combatbonus}"
+              data-weapon="${data.weapon}"
+    >
+      Follow-Up
+    </button>
   `;
-
-    Hooks.off("renderChatMessage", window.staffHook);
-
-    window.damageHook = Hooks.on("renderChatMessage", (message, html) => {
-
-      html.find(".damage-apply").click(async (ev) => {
-
-        const btn = ev.currentTarget;
-
-        const targetToken = canvas.tokens.get(btn.dataset.target);
-        const target = targetToken?.actor;
-        if (!target) return;
-
-        await this.applyDamage(target, btn.dataset);
-
-        btn.disabled = true;
-      });
-    });
 
     ChatMessage.create({
       content: chatContent
     });
   }
-
-  async applyDamage(target, data) {
+async applyDamage(target, data) {
 
     await target.update({
       "system.hp.value": target.system.hp.value - Number(data.damage)
     })
-
-    // const soundEffect = await new Roll(`1d100`).evaluate();
-    // if (soundEffect.total > 99 && target.system.hp.value === 0) {
-    //   if (!target.system.tags[6]) {
-    //     AudioHelper.play({ src: "systems/fediy/assets/sounds/death.mp3", volume: 0.2, autoplay: true, loop: false }, true);
-    //   } else {
-    //     AudioHelper.play({ src: "systems/fediy/assets/sounds/death2.wav", volume: 0.2, autoplay: true, loop: false }, true);
-    //   }
-    // }
   }
-
+  
   async applyStaff(actor, target, data) {
 
     if (target) {

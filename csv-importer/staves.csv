@@ -32,8 +32,8 @@ Silent Mist ;Light Staff;0;0;2;1;3;2000;21;18;36;0;0;none;One Tile;Target a tile
 Clayshape ;Anima Staff;0;0;1;1;;1200;15;6;6;0;0;none;One Tile;Target an empty tile, and summon a Golem there. Its Level equals your Level -5 (minimum of 1).
 Clockwork ;Anima Staff;0;0;1;1;;2500;20;10;6;0;0;none;One Tile;Target an empty tile, and summon an Automaton (Humanoid or Knight - Your Choice) there. Its Level equals your Level.
 Repair ;Anima Staff;0;1;0;1;;750;10;5;18;12;2;none;One Ally;Heals a target, which must have the Artificial Tag, even if they have the Abiotic Ability and/or were Summoned.
-Gust ;Anima Staff;90;1;0;1;7;500;9;4;12;0;0;none;One Unit;On hit, move the target one tile. Automatically hits allies.
-Tailwind ;Anima Staff;80;1;0;1;7;1100;16;7;12;0;0;none;One Unit;On hit, move the target two tiles. Automatically hits allies.
+Gust ;Anima Staff;90;1;0;1;7;500;9;4;12;0;0;orally;One Unit;On hit, move the target one tile. Automatically hits allies.
+Tailwind ;Anima Staff;80;1;0;1;7;1100;16;7;12;0;0;orally;One Unit;On hit, move the target two tiles. Automatically hits allies.
 Wind Rune ;Anima Staff;0;0;1;1;;500;5;3;12;0;0;none;One Tile;Target an empty tile and choose one of the four cardinal directions. Create a Trap on the target tile, which moves the triggering Unit one tile in the chosen direction. This does not end the triggering Unit's action.
 Maelstrom ;Anima Staff;0;0;2;1;5;2100;16;12;36;0;0;none;One Tile;Target a tile. Create a square of strong winds that covers 5x5 tiles, which costs 3 movement to Flying units.
 Fire Rune ;Anima Staff;0;0;1;1;;500;10;6;12;0;0;none;One Tile;Target an empty tile. Create a Trap on the target tile, which causes (Mag+7) Magical Damage to the triggering Unit. This does not end the triggering Unit's action.

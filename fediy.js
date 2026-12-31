@@ -449,7 +449,7 @@ const CUSTOM_DISPOSITIONS = {
   enemy: { label: "Enemy Faction", combatGroup: "Enemies", groupOrder: 3, targetable: true }
 };
 
-function getCustomDisposition(entity) {
+export function getCustomDisposition(entity) {
   const tokenDoc =
     entity?.document ??
     entity?.token ??
@@ -762,3 +762,57 @@ function renderCustomDispositionField(app, element) {
 
 Hooks.on("renderTokenConfig", renderCustomDispositionField);
 Hooks.on("renderPrototypeTokenConfig", renderCustomDispositionField);
+
+Hooks.on("renderChatMessage", (message, html) => {
+
+  html.find(".damage-apply").off("click").on("click", async (ev) => {
+    const btn = ev.currentTarget;
+    btn.disabled = true;
+
+    const targetToken = canvas.tokens.get(btn.dataset.target);
+    const target = targetToken?.actor;
+    if (!target) return;
+
+    await GeneralItem.prototype.applyDamage(target, btn.dataset);
+  });
+
+  html.find(".follow-up").off("click").on("click", async (ev) => {
+    const btn = ev.currentTarget;
+    btn.disabled = true;
+
+    const targetToken = canvas.tokens.get(btn.dataset.target);
+    if (!targetToken) return;
+
+    await GeneralItem.prototype.followUp(targetToken, btn.dataset);
+  });
+
+  html.find(".staff-apply").off("click").on("click", async (ev) => {
+    const btn = ev.currentTarget;
+    btn.disabled = true;
+
+    const actorToken = canvas.tokens.get(btn.dataset.actor);
+    const actor = actorToken?.actor;
+    if (!actor) return;
+
+    const targetToken = btn.dataset.target ? canvas.tokens.get(btn.dataset.target) : null;
+    const target = targetToken?.actor ?? null;
+
+    await GeneralItem.prototype.applyStaff(actor, target, btn.dataset);
+  });
+
+  html.find(".staff-multiapply").off("click").on("click", async (ev) => {
+    const btn = ev.currentTarget;
+    btn.disabled = true;
+
+    const actorToken = canvas.tokens.get(btn.dataset.actor);
+    const actor = actorToken?.actor;
+    if (!actor) return;
+
+    const targetIds = btn.dataset.targets ? JSON.parse(btn.dataset.targets) : [];
+    const targetTokens = targetIds
+      .map(id => canvas.tokens.get(id))
+      .filter(t => t);
+
+    await GeneralItem.prototype.applyMultiStaff(actor, targetTokens, btn.dataset);
+  });
+});
